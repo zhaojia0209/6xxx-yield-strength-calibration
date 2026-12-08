@@ -1,0 +1,7 @@
+﻿protocol,comparator,reference,delta_mae_mpa,conditional_bootstrap_p025,conditional_bootstrap_p975
+condition_holdout,CNN + attention,CNN + mean,-0.07052990525960923,-0.1834727077037096,0.042367266606539555
+condition_holdout,CNN + phase attention,CNN + mean,-0.08071679870132357,-0.3080475013663526,0.13728281205077658
+condition_holdout,Ridge,CNN + mean,0.31977631509304044,0.053750109786167746,0.583339208241552
+alloy_holdout,CNN + attention,CNN + mean,7.580993399041461,4.9560241264176925,10.014889134097725
+alloy_holdout,CNN + phase attention,CNN + mean,0.6865457537569273,-2.376682264485145,3.4653351807008392
+alloy_holdout,Ridge,CNN + mean,12.462801926748632,7.455136145970699,17.610188254196366

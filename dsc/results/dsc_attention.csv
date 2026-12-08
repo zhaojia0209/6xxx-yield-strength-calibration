@@ -1,0 +1,2101 @@
+﻿protocol,fold,model,condition_id,alloy,window_c,weight
+condition_holdout,1,CNN + mean,6016_AR,AA6016,50–130,0.14285715
+condition_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,50–130,0.14285715
+condition_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,50–130,0.14285715
+condition_holdout,1,CNN + mean,6016_NA_4h,AA6016,50–130,0.14285715
+condition_holdout,1,CNN + mean,6016_W,AA6016,50–130,0.14285715
+condition_holdout,1,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,50–130,0.14285715
+condition_holdout,1,CNN + mean,6063_DAA_1h@200°C,AA6063,50–130,0.14285715
+condition_holdout,1,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,50–130,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_2h@180°C,AA6082,50–130,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_4h@180°C,AA6082,50–130,0.14285715
+condition_holdout,1,CNN + mean,6016_AR,AA6016,130–200,0.14285715
+condition_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,130–200,0.14285715
+condition_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,130–200,0.14285715
+condition_holdout,1,CNN + mean,6016_NA_4h,AA6016,130–200,0.14285715
+condition_holdout,1,CNN + mean,6016_W,AA6016,130–200,0.14285715
+condition_holdout,1,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,130–200,0.14285715
+condition_holdout,1,CNN + mean,6063_DAA_1h@200°C,AA6063,130–200,0.14285715
+condition_holdout,1,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,130–200,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_2h@180°C,AA6082,130–200,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_4h@180°C,AA6082,130–200,0.14285715
+condition_holdout,1,CNN + mean,6016_AR,AA6016,200–230,0.14285715
+condition_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,200–230,0.14285715
+condition_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,200–230,0.14285715
+condition_holdout,1,CNN + mean,6016_NA_4h,AA6016,200–230,0.14285715
+condition_holdout,1,CNN + mean,6016_W,AA6016,200–230,0.14285715
+condition_holdout,1,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,200–230,0.14285715
+condition_holdout,1,CNN + mean,6063_DAA_1h@200°C,AA6063,200–230,0.14285715
+condition_holdout,1,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,200–230,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_2h@180°C,AA6082,200–230,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_4h@180°C,AA6082,200–230,0.14285715
+condition_holdout,1,CNN + mean,6016_AR,AA6016,230–270,0.14285715
+condition_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,230–270,0.14285715
+condition_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,230–270,0.14285715
+condition_holdout,1,CNN + mean,6016_NA_4h,AA6016,230–270,0.14285715
+condition_holdout,1,CNN + mean,6016_W,AA6016,230–270,0.14285715
+condition_holdout,1,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,230–270,0.14285715
+condition_holdout,1,CNN + mean,6063_DAA_1h@200°C,AA6063,230–270,0.14285715
+condition_holdout,1,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,230–270,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_2h@180°C,AA6082,230–270,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_4h@180°C,AA6082,230–270,0.14285715
+condition_holdout,1,CNN + mean,6016_AR,AA6016,270–330,0.14285715
+condition_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,270–330,0.14285715
+condition_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,270–330,0.14285715
+condition_holdout,1,CNN + mean,6016_NA_4h,AA6016,270–330,0.14285715
+condition_holdout,1,CNN + mean,6016_W,AA6016,270–330,0.14285715
+condition_holdout,1,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,270–330,0.14285715
+condition_holdout,1,CNN + mean,6063_DAA_1h@200°C,AA6063,270–330,0.14285715
+condition_holdout,1,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,270–330,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_2h@180°C,AA6082,270–330,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_4h@180°C,AA6082,270–330,0.14285715
+condition_holdout,1,CNN + mean,6016_AR,AA6016,330–400,0.14285715
+condition_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,330–400,0.14285715
+condition_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,330–400,0.14285715
+condition_holdout,1,CNN + mean,6016_NA_4h,AA6016,330–400,0.14285715
+condition_holdout,1,CNN + mean,6016_W,AA6016,330–400,0.14285715
+condition_holdout,1,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,330–400,0.14285715
+condition_holdout,1,CNN + mean,6063_DAA_1h@200°C,AA6063,330–400,0.14285715
+condition_holdout,1,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,330–400,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_2h@180°C,AA6082,330–400,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_4h@180°C,AA6082,330–400,0.14285715
+condition_holdout,1,CNN + mean,6016_AR,AA6016,400–580,0.14285715
+condition_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,400–580,0.14285715
+condition_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,400–580,0.14285715
+condition_holdout,1,CNN + mean,6016_NA_4h,AA6016,400–580,0.14285715
+condition_holdout,1,CNN + mean,6016_W,AA6016,400–580,0.14285715
+condition_holdout,1,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,400–580,0.14285715
+condition_holdout,1,CNN + mean,6063_DAA_1h@200°C,AA6063,400–580,0.14285715
+condition_holdout,1,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,400–580,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_2h@180°C,AA6082,400–580,0.14285715
+condition_holdout,1,CNN + mean,6082_DAA_4h@180°C,AA6082,400–580,0.14285715
+condition_holdout,1,CNN + attention,6016_AR,AA6016,50–130,0.12274009
+condition_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,50–130,0.12570113
+condition_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,50–130,0.131062
+condition_holdout,1,CNN + attention,6016_NA_4h,AA6016,50–130,0.114893466
+condition_holdout,1,CNN + attention,6016_W,AA6016,50–130,0.112464435
+condition_holdout,1,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,50–130,0.1351008
+condition_holdout,1,CNN + attention,6063_DAA_1h@200°C,AA6063,50–130,0.12413576
+condition_holdout,1,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,50–130,0.11675659
+condition_holdout,1,CNN + attention,6082_DAA_2h@180°C,AA6082,50–130,0.13112119
+condition_holdout,1,CNN + attention,6082_DAA_4h@180°C,AA6082,50–130,0.13520797
+condition_holdout,1,CNN + attention,6016_AR,AA6016,130–200,0.12234064
+condition_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,130–200,0.12579538
+condition_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,130–200,0.13083155
+condition_holdout,1,CNN + attention,6016_NA_4h,AA6016,130–200,0.11481884
+condition_holdout,1,CNN + attention,6016_W,AA6016,130–200,0.111197986
+condition_holdout,1,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,130–200,0.13451396
+condition_holdout,1,CNN + attention,6063_DAA_1h@200°C,AA6063,130–200,0.12359911
+condition_holdout,1,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,130–200,0.11612446
+condition_holdout,1,CNN + attention,6082_DAA_2h@180°C,AA6082,130–200,0.13053787
+condition_holdout,1,CNN + attention,6082_DAA_4h@180°C,AA6082,130–200,0.13445029
+condition_holdout,1,CNN + attention,6016_AR,AA6016,200–230,0.12010956
+condition_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,200–230,0.12804015
+condition_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,200–230,0.1319649
+condition_holdout,1,CNN + attention,6016_NA_4h,AA6016,200–230,0.11205411
+condition_holdout,1,CNN + attention,6016_W,AA6016,200–230,0.11067786
+condition_holdout,1,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,200–230,0.13530459
+condition_holdout,1,CNN + attention,6063_DAA_1h@200°C,AA6063,200–230,0.12421149
+condition_holdout,1,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,200–230,0.11615477
+condition_holdout,1,CNN + attention,6082_DAA_2h@180°C,AA6082,200–230,0.13021295
+condition_holdout,1,CNN + attention,6082_DAA_4h@180°C,AA6082,200–230,0.1346815
+condition_holdout,1,CNN + attention,6016_AR,AA6016,230–270,0.12818317
+condition_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,230–270,0.12291635
+condition_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,230–270,0.12803294
+condition_holdout,1,CNN + attention,6016_NA_4h,AA6016,230–270,0.21158135
+condition_holdout,1,CNN + attention,6016_W,AA6016,230–270,0.28860298
+condition_holdout,1,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,230–270,0.13216604
+condition_holdout,1,CNN + attention,6063_DAA_1h@200°C,AA6063,230–270,0.123520195
+condition_holdout,1,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,230–270,0.13107745
+condition_holdout,1,CNN + attention,6082_DAA_2h@180°C,AA6082,230–270,0.1276924
+condition_holdout,1,CNN + attention,6082_DAA_4h@180°C,AA6082,230–270,0.13174106
+condition_holdout,1,CNN + attention,6016_AR,AA6016,270–330,0.22963832
+condition_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,270–330,0.16894259
+condition_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,270–330,0.16443716
+condition_holdout,1,CNN + attention,6016_NA_4h,AA6016,270–330,0.19127369
+condition_holdout,1,CNN + attention,6016_W,AA6016,270–330,0.1280417
+condition_holdout,1,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,270–330,0.14298517
+condition_holdout,1,CNN + attention,6063_DAA_1h@200°C,AA6063,270–330,0.21458693
+condition_holdout,1,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,270–330,0.25545934
+condition_holdout,1,CNN + attention,6082_DAA_2h@180°C,AA6082,270–330,0.18321401
+condition_holdout,1,CNN + attention,6082_DAA_4h@180°C,AA6082,270–330,0.16675371
+condition_holdout,1,CNN + attention,6016_AR,AA6016,330–400,0.15362038
+condition_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,330–400,0.15947627
+condition_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,330–400,0.17175065
+condition_holdout,1,CNN + attention,6016_NA_4h,AA6016,330–400,0.120277785
+condition_holdout,1,CNN + attention,6016_W,AA6016,330–400,0.11482387
+condition_holdout,1,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,330–400,0.13712464
+condition_holdout,1,CNN + attention,6063_DAA_1h@200°C,AA6063,330–400,0.1298423
+condition_holdout,1,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,330–400,0.11825099
+condition_holdout,1,CNN + attention,6082_DAA_2h@180°C,AA6082,330–400,0.13161695
+condition_holdout,1,CNN + attention,6082_DAA_4h@180°C,AA6082,330–400,0.13574357
+condition_holdout,1,CNN + attention,6016_AR,AA6016,400–580,0.12336781
+condition_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,400–580,0.16912813
+condition_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,400–580,0.14192075
+condition_holdout,1,CNN + attention,6016_NA_4h,AA6016,400–580,0.13510077
+condition_holdout,1,CNN + attention,6016_W,AA6016,400–580,0.1341912
+condition_holdout,1,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,400–580,0.18280482
+condition_holdout,1,CNN + attention,6063_DAA_1h@200°C,AA6063,400–580,0.16010416
+condition_holdout,1,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,400–580,0.14617638
+condition_holdout,1,CNN + attention,6082_DAA_2h@180°C,AA6082,400–580,0.16560467
+condition_holdout,1,CNN + attention,6082_DAA_4h@180°C,AA6082,400–580,0.16142185
+condition_holdout,1,CNN + phase attention,6016_AR,AA6016,50–130,0.09250063
+condition_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,50–130,0.09373406
+condition_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,50–130,0.10330316
+condition_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,50–130,0.081184305
+condition_holdout,1,CNN + phase attention,6016_W,AA6016,50–130,0.07761926
+condition_holdout,1,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,50–130,0.10515649
+condition_holdout,1,CNN + phase attention,6063_DAA_1h@200°C,AA6063,50–130,0.0931905
+condition_holdout,1,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,50–130,0.08621585
+condition_holdout,1,CNN + phase attention,6082_DAA_2h@180°C,AA6082,50–130,0.10184748
+condition_holdout,1,CNN + phase attention,6082_DAA_4h@180°C,AA6082,50–130,0.10561363
+condition_holdout,1,CNN + phase attention,6016_AR,AA6016,130–200,0.09400708
+condition_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,130–200,0.094870575
+condition_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,130–200,0.10381555
+condition_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,130–200,0.07987694
+condition_holdout,1,CNN + phase attention,6016_W,AA6016,130–200,0.07800126
+condition_holdout,1,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,130–200,0.10549114
+condition_holdout,1,CNN + phase attention,6063_DAA_1h@200°C,AA6063,130–200,0.09351171
+condition_holdout,1,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,130–200,0.08765826
+condition_holdout,1,CNN + phase attention,6082_DAA_2h@180°C,AA6082,130–200,0.10276646
+condition_holdout,1,CNN + phase attention,6082_DAA_4h@180°C,AA6082,130–200,0.10640311
+condition_holdout,1,CNN + phase attention,6016_AR,AA6016,200–230,0.09564284
+condition_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,200–230,0.096132345
+condition_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,200–230,0.10480008
+condition_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,200–230,0.08028334
+condition_holdout,1,CNN + phase attention,6016_W,AA6016,200–230,0.09340158
+condition_holdout,1,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,200–230,0.10717657
+condition_holdout,1,CNN + phase attention,6063_DAA_1h@200°C,AA6063,200–230,0.09479761
+condition_holdout,1,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,200–230,0.0899474
+condition_holdout,1,CNN + phase attention,6082_DAA_2h@180°C,AA6082,200–230,0.10473087
+condition_holdout,1,CNN + phase attention,6082_DAA_4h@180°C,AA6082,200–230,0.10959375
+condition_holdout,1,CNN + phase attention,6016_AR,AA6016,230–270,0.3262157
+condition_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,230–270,0.19442795
+condition_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,230–270,0.21279152
+condition_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,230–270,0.3496568
+condition_holdout,1,CNN + phase attention,6016_W,AA6016,230–270,0.3946128
+condition_holdout,1,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,230–270,0.21910173
+condition_holdout,1,CNN + phase attention,6063_DAA_1h@200°C,AA6063,230–270,0.19213228
+condition_holdout,1,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,230–270,0.32988286
+condition_holdout,1,CNN + phase attention,6082_DAA_2h@180°C,AA6082,230–270,0.2102778
+condition_holdout,1,CNN + phase attention,6082_DAA_4h@180°C,AA6082,230–270,0.22253872
+condition_holdout,1,CNN + phase attention,6016_AR,AA6016,270–330,0.17509778
+condition_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,270–330,0.1753519
+condition_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,270–330,0.18793266
+condition_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,270–330,0.14800079
+condition_holdout,1,CNN + phase attention,6016_W,AA6016,270–330,0.1134214
+condition_holdout,1,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,270–330,0.11824012
+condition_holdout,1,CNN + phase attention,6063_DAA_1h@200°C,AA6063,270–330,0.21327108
+condition_holdout,1,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,270–330,0.14061405
+condition_holdout,1,CNN + phase attention,6082_DAA_2h@180°C,AA6082,270–330,0.1512221
+condition_holdout,1,CNN + phase attention,6082_DAA_4h@180°C,AA6082,270–330,0.1397145
+condition_holdout,1,CNN + phase attention,6016_AR,AA6016,330–400,0.11007291
+condition_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,330–400,0.13900177
+condition_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,330–400,0.12595259
+condition_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,330–400,0.10400746
+condition_holdout,1,CNN + phase attention,6016_W,AA6016,330–400,0.087590754
+condition_holdout,1,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,330–400,0.110775255
+condition_holdout,1,CNN + phase attention,6063_DAA_1h@200°C,AA6063,330–400,0.10780599
+condition_holdout,1,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,330–400,0.097799875
+condition_holdout,1,CNN + phase attention,6082_DAA_2h@180°C,AA6082,330–400,0.10826864
+condition_holdout,1,CNN + phase attention,6082_DAA_4h@180°C,AA6082,330–400,0.11217418
+condition_holdout,1,CNN + phase attention,6016_AR,AA6016,400–580,0.106463015
+condition_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,400–580,0.2064814
+condition_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,400–580,0.16140449
+condition_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,400–580,0.15699032
+condition_holdout,1,CNN + phase attention,6016_W,AA6016,400–580,0.15535301
+condition_holdout,1,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,400–580,0.23405874
+condition_holdout,1,CNN + phase attention,6063_DAA_1h@200°C,AA6063,400–580,0.20529084
+condition_holdout,1,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,400–580,0.16788168
+condition_holdout,1,CNN + phase attention,6082_DAA_2h@180°C,AA6082,400–580,0.22088672
+condition_holdout,1,CNN + phase attention,6082_DAA_4h@180°C,AA6082,400–580,0.2039621
+condition_holdout,2,CNN + mean,6016_DAA_35min@185°C,AA6016,50–130,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,50–130,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,50–130,0.14285715
+condition_holdout,2,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,50–130,0.14285715
+condition_holdout,2,CNN + mean,6016_PA_5h@100°C,AA6016,50–130,0.14285715
+condition_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,50–130,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_1h@180°C,AA6063,50–130,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_6h@200°C,AA6063,50–130,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_12h@190°C,AA6082,50–130,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_3h@190°C,AA6082,50–130,0.14285715
+condition_holdout,2,CNN + mean,6016_DAA_35min@185°C,AA6016,130–200,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,130–200,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,130–200,0.14285715
+condition_holdout,2,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,130–200,0.14285715
+condition_holdout,2,CNN + mean,6016_PA_5h@100°C,AA6016,130–200,0.14285715
+condition_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,130–200,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_1h@180°C,AA6063,130–200,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_6h@200°C,AA6063,130–200,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_12h@190°C,AA6082,130–200,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_3h@190°C,AA6082,130–200,0.14285715
+condition_holdout,2,CNN + mean,6016_DAA_35min@185°C,AA6016,200–230,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,200–230,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,200–230,0.14285715
+condition_holdout,2,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,200–230,0.14285715
+condition_holdout,2,CNN + mean,6016_PA_5h@100°C,AA6016,200–230,0.14285715
+condition_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,200–230,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_1h@180°C,AA6063,200–230,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_6h@200°C,AA6063,200–230,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_12h@190°C,AA6082,200–230,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_3h@190°C,AA6082,200–230,0.14285715
+condition_holdout,2,CNN + mean,6016_DAA_35min@185°C,AA6016,230–270,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,230–270,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,230–270,0.14285715
+condition_holdout,2,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,230–270,0.14285715
+condition_holdout,2,CNN + mean,6016_PA_5h@100°C,AA6016,230–270,0.14285715
+condition_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,230–270,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_1h@180°C,AA6063,230–270,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_6h@200°C,AA6063,230–270,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_12h@190°C,AA6082,230–270,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_3h@190°C,AA6082,230–270,0.14285715
+condition_holdout,2,CNN + mean,6016_DAA_35min@185°C,AA6016,270–330,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,270–330,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,270–330,0.14285715
+condition_holdout,2,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,270–330,0.14285715
+condition_holdout,2,CNN + mean,6016_PA_5h@100°C,AA6016,270–330,0.14285715
+condition_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,270–330,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_1h@180°C,AA6063,270–330,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_6h@200°C,AA6063,270–330,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_12h@190°C,AA6082,270–330,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_3h@190°C,AA6082,270–330,0.14285715
+condition_holdout,2,CNN + mean,6016_DAA_35min@185°C,AA6016,330–400,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,330–400,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,330–400,0.14285715
+condition_holdout,2,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,330–400,0.14285715
+condition_holdout,2,CNN + mean,6016_PA_5h@100°C,AA6016,330–400,0.14285715
+condition_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,330–400,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_1h@180°C,AA6063,330–400,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_6h@200°C,AA6063,330–400,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_12h@190°C,AA6082,330–400,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_3h@190°C,AA6082,330–400,0.14285715
+condition_holdout,2,CNN + mean,6016_DAA_35min@185°C,AA6016,400–580,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,400–580,0.14285715
+condition_holdout,2,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,400–580,0.14285715
+condition_holdout,2,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,400–580,0.14285715
+condition_holdout,2,CNN + mean,6016_PA_5h@100°C,AA6016,400–580,0.14285715
+condition_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,400–580,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_1h@180°C,AA6063,400–580,0.14285715
+condition_holdout,2,CNN + mean,6063_DAA_6h@200°C,AA6063,400–580,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_12h@190°C,AA6082,400–580,0.14285715
+condition_holdout,2,CNN + mean,6082_DAA_3h@190°C,AA6082,400–580,0.14285715
+condition_holdout,2,CNN + attention,6016_DAA_35min@185°C,AA6016,50–130,0.11491153
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,50–130,0.11885027
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,50–130,0.11729457
+condition_holdout,2,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,50–130,0.12653647
+condition_holdout,2,CNN + attention,6016_PA_5h@100°C,AA6016,50–130,0.12002168
+condition_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,50–130,0.1177704
+condition_holdout,2,CNN + attention,6063_DAA_1h@180°C,AA6063,50–130,0.13021515
+condition_holdout,2,CNN + attention,6063_DAA_6h@200°C,AA6063,50–130,0.1335668
+condition_holdout,2,CNN + attention,6082_DAA_12h@190°C,AA6082,50–130,0.13248168
+condition_holdout,2,CNN + attention,6082_DAA_3h@190°C,AA6082,50–130,0.1319203
+condition_holdout,2,CNN + attention,6016_DAA_35min@185°C,AA6016,130–200,0.115789235
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,130–200,0.11950612
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,130–200,0.11832327
+condition_holdout,2,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,130–200,0.1274115
+condition_holdout,2,CNN + attention,6016_PA_5h@100°C,AA6016,130–200,0.120878376
+condition_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,130–200,0.1183948
+condition_holdout,2,CNN + attention,6063_DAA_1h@180°C,AA6063,130–200,0.13207579
+condition_holdout,2,CNN + attention,6063_DAA_6h@200°C,AA6063,130–200,0.13492864
+condition_holdout,2,CNN + attention,6082_DAA_12h@190°C,AA6082,130–200,0.13383289
+condition_holdout,2,CNN + attention,6082_DAA_3h@190°C,AA6082,130–200,0.13416779
+condition_holdout,2,CNN + attention,6016_DAA_35min@185°C,AA6016,200–230,0.11522252
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,200–230,0.11913385
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,200–230,0.12197418
+condition_holdout,2,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,200–230,0.12828994
+condition_holdout,2,CNN + attention,6016_PA_5h@100°C,AA6016,200–230,0.12811865
+condition_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,200–230,0.1195448
+condition_holdout,2,CNN + attention,6063_DAA_1h@180°C,AA6063,200–230,0.13540114
+condition_holdout,2,CNN + attention,6063_DAA_6h@200°C,AA6063,200–230,0.13795798
+condition_holdout,2,CNN + attention,6082_DAA_12h@190°C,AA6082,200–230,0.13888915
+condition_holdout,2,CNN + attention,6082_DAA_3h@190°C,AA6082,200–230,0.13780408
+condition_holdout,2,CNN + attention,6016_DAA_35min@185°C,AA6016,230–270,0.118805915
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,230–270,0.12017868
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,230–270,0.13699543
+condition_holdout,2,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,230–270,0.13804917
+condition_holdout,2,CNN + attention,6016_PA_5h@100°C,AA6016,230–270,0.13891432
+condition_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,230–270,0.24695182
+condition_holdout,2,CNN + attention,6063_DAA_1h@180°C,AA6063,230–270,0.13406004
+condition_holdout,2,CNN + attention,6063_DAA_6h@200°C,AA6063,230–270,0.13984075
+condition_holdout,2,CNN + attention,6082_DAA_12h@190°C,AA6082,230–270,0.14004745
+condition_holdout,2,CNN + attention,6082_DAA_3h@190°C,AA6082,230–270,0.1401241
+condition_holdout,2,CNN + attention,6016_DAA_35min@185°C,AA6016,270–330,0.23109443
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,270–330,0.23783676
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,270–330,0.22609848
+condition_holdout,2,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,270–330,0.1924145
+condition_holdout,2,CNN + attention,6016_PA_5h@100°C,AA6016,270–330,0.20572527
+condition_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,270–330,0.14479911
+condition_holdout,2,CNN + attention,6063_DAA_1h@180°C,AA6063,270–330,0.17400074
+condition_holdout,2,CNN + attention,6063_DAA_6h@200°C,AA6063,270–330,0.14557183
+condition_holdout,2,CNN + attention,6082_DAA_12h@190°C,AA6082,270–330,0.13573818
+condition_holdout,2,CNN + attention,6082_DAA_3h@190°C,AA6082,270–330,0.13897347
+condition_holdout,2,CNN + attention,6016_DAA_35min@185°C,AA6016,330–400,0.17352319
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,330–400,0.15311103
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,330–400,0.15148257
+condition_holdout,2,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,330–400,0.13087486
+condition_holdout,2,CNN + attention,6016_PA_5h@100°C,AA6016,330–400,0.15149008
+condition_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,330–400,0.118965805
+condition_holdout,2,CNN + attention,6063_DAA_1h@180°C,AA6063,330–400,0.14149894
+condition_holdout,2,CNN + attention,6063_DAA_6h@200°C,AA6063,330–400,0.15099801
+condition_holdout,2,CNN + attention,6082_DAA_12h@190°C,AA6082,330–400,0.16850583
+condition_holdout,2,CNN + attention,6082_DAA_3h@190°C,AA6082,330–400,0.16648881
+condition_holdout,2,CNN + attention,6016_DAA_35min@185°C,AA6016,400–580,0.13065319
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,400–580,0.13138321
+condition_holdout,2,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,400–580,0.1278315
+condition_holdout,2,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,400–580,0.15642354
+condition_holdout,2,CNN + attention,6016_PA_5h@100°C,AA6016,400–580,0.13485162
+condition_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,400–580,0.1335733
+condition_holdout,2,CNN + attention,6063_DAA_1h@180°C,AA6063,400–580,0.15274818
+condition_holdout,2,CNN + attention,6063_DAA_6h@200°C,AA6063,400–580,0.15713601
+condition_holdout,2,CNN + attention,6082_DAA_12h@190°C,AA6082,400–580,0.15050481
+condition_holdout,2,CNN + attention,6082_DAA_3h@190°C,AA6082,400–580,0.15052146
+condition_holdout,2,CNN + phase attention,6016_DAA_35min@185°C,AA6016,50–130,0.104644544
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,50–130,0.106292106
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,50–130,0.10438598
+condition_holdout,2,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,50–130,0.11051375
+condition_holdout,2,CNN + phase attention,6016_PA_5h@100°C,AA6016,50–130,0.10743452
+condition_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,50–130,0.103489794
+condition_holdout,2,CNN + phase attention,6063_DAA_1h@180°C,AA6063,50–130,0.1140337
+condition_holdout,2,CNN + phase attention,6063_DAA_6h@200°C,AA6063,50–130,0.11336044
+condition_holdout,2,CNN + phase attention,6082_DAA_12h@190°C,AA6082,50–130,0.11273712
+condition_holdout,2,CNN + phase attention,6082_DAA_3h@190°C,AA6082,50–130,0.111205615
+condition_holdout,2,CNN + phase attention,6016_DAA_35min@185°C,AA6016,130–200,0.1057592
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,130–200,0.10707571
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,130–200,0.10531631
+condition_holdout,2,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,130–200,0.111627094
+condition_holdout,2,CNN + phase attention,6016_PA_5h@100°C,AA6016,130–200,0.108463086
+condition_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,130–200,0.10438099
+condition_holdout,2,CNN + phase attention,6063_DAA_1h@180°C,AA6063,130–200,0.11552355
+condition_holdout,2,CNN + phase attention,6063_DAA_6h@200°C,AA6063,130–200,0.11446547
+condition_holdout,2,CNN + phase attention,6082_DAA_12h@190°C,AA6082,130–200,0.11387717
+condition_holdout,2,CNN + phase attention,6082_DAA_3h@190°C,AA6082,130–200,0.11281445
+condition_holdout,2,CNN + phase attention,6016_DAA_35min@185°C,AA6016,200–230,0.10610359
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,200–230,0.10750457
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,200–230,0.10697242
+condition_holdout,2,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,200–230,0.11334827
+condition_holdout,2,CNN + phase attention,6016_PA_5h@100°C,AA6016,200–230,0.11146486
+condition_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,200–230,0.1057281
+condition_holdout,2,CNN + phase attention,6063_DAA_1h@180°C,AA6063,200–230,0.117530726
+condition_holdout,2,CNN + phase attention,6063_DAA_6h@200°C,AA6063,200–230,0.1163767
+condition_holdout,2,CNN + phase attention,6082_DAA_12h@190°C,AA6082,200–230,0.11713741
+condition_holdout,2,CNN + phase attention,6082_DAA_3h@190°C,AA6082,200–230,0.1158177
+condition_holdout,2,CNN + phase attention,6016_DAA_35min@185°C,AA6016,230–270,0.21733083
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,230–270,0.21809794
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,230–270,0.2426555
+condition_holdout,2,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,230–270,0.23476912
+condition_holdout,2,CNN + phase attention,6016_PA_5h@100°C,AA6016,230–270,0.24319933
+condition_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,230–270,0.2980841
+condition_holdout,2,CNN + phase attention,6063_DAA_1h@180°C,AA6063,230–270,0.24465191
+condition_holdout,2,CNN + phase attention,6063_DAA_6h@200°C,AA6063,230–270,0.25270364
+condition_holdout,2,CNN + phase attention,6082_DAA_12h@190°C,AA6082,230–270,0.25703648
+condition_holdout,2,CNN + phase attention,6082_DAA_3h@190°C,AA6082,230–270,0.25815317
+condition_holdout,2,CNN + phase attention,6016_DAA_35min@185°C,AA6016,270–330,0.16968878
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,270–330,0.157483
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,270–330,0.15398884
+condition_holdout,2,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,270–330,0.14297783
+condition_holdout,2,CNN + phase attention,6016_PA_5h@100°C,AA6016,270–330,0.15464093
+condition_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,270–330,0.16418058
+condition_holdout,2,CNN + phase attention,6063_DAA_1h@180°C,AA6063,270–330,0.13319387
+condition_holdout,2,CNN + phase attention,6063_DAA_6h@200°C,AA6063,270–330,0.12527114
+condition_holdout,2,CNN + phase attention,6082_DAA_12h@190°C,AA6082,270–330,0.11922586
+condition_holdout,2,CNN + phase attention,6082_DAA_3h@190°C,AA6082,270–330,0.11907276
+condition_holdout,2,CNN + phase attention,6016_DAA_35min@185°C,AA6016,330–400,0.17276257
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,330–400,0.16958992
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,330–400,0.16182458
+condition_holdout,2,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,330–400,0.12566513
+condition_holdout,2,CNN + phase attention,6016_PA_5h@100°C,AA6016,330–400,0.14961417
+condition_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,330–400,0.10899002
+condition_holdout,2,CNN + phase attention,6063_DAA_1h@180°C,AA6063,330–400,0.14061514
+condition_holdout,2,CNN + phase attention,6063_DAA_6h@200°C,AA6063,330–400,0.14483015
+condition_holdout,2,CNN + phase attention,6082_DAA_12h@190°C,AA6082,330–400,0.15051417
+condition_holdout,2,CNN + phase attention,6082_DAA_3h@190°C,AA6082,330–400,0.1540391
+condition_holdout,2,CNN + phase attention,6016_DAA_35min@185°C,AA6016,400–580,0.12371046
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,400–580,0.13395675
+condition_holdout,2,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,400–580,0.124856345
+condition_holdout,2,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,400–580,0.16109882
+condition_holdout,2,CNN + phase attention,6016_PA_5h@100°C,AA6016,400–580,0.12518306
+condition_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,400–580,0.115146436
+condition_holdout,2,CNN + phase attention,6063_DAA_1h@180°C,AA6063,400–580,0.13445109
+condition_holdout,2,CNN + phase attention,6063_DAA_6h@200°C,AA6063,400–580,0.13299252
+condition_holdout,2,CNN + phase attention,6082_DAA_12h@190°C,AA6082,400–580,0.1294718
+condition_holdout,2,CNN + phase attention,6082_DAA_3h@190°C,AA6082,400–580,0.12889723
+condition_holdout,3,CNN + mean,6016_AR+AA_6h@200°C,AA6016,50–130,0.14285715
+condition_holdout,3,CNN + mean,6016_DAA_6h@200°C,AA6016,50–130,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_1d,AA6016,50–130,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_8d,AA6016,50–130,0.14285715
+condition_holdout,3,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,50–130,0.14285715
+condition_holdout,3,CNN + mean,6061_DAA_6h@200°C,AA6061,50–130,0.14285715
+condition_holdout,3,CNN + mean,6063_NA_22d,AA6063,50–130,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_3h@180°C,AA6082,50–130,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_6h@180°C,AA6082,50–130,0.14285715
+condition_holdout,3,CNN + mean,6082_W,AA6082,50–130,0.14285715
+condition_holdout,3,CNN + mean,6016_AR+AA_6h@200°C,AA6016,130–200,0.14285715
+condition_holdout,3,CNN + mean,6016_DAA_6h@200°C,AA6016,130–200,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_1d,AA6016,130–200,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_8d,AA6016,130–200,0.14285715
+condition_holdout,3,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,130–200,0.14285715
+condition_holdout,3,CNN + mean,6061_DAA_6h@200°C,AA6061,130–200,0.14285715
+condition_holdout,3,CNN + mean,6063_NA_22d,AA6063,130–200,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_3h@180°C,AA6082,130–200,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_6h@180°C,AA6082,130–200,0.14285715
+condition_holdout,3,CNN + mean,6082_W,AA6082,130–200,0.14285715
+condition_holdout,3,CNN + mean,6016_AR+AA_6h@200°C,AA6016,200–230,0.14285715
+condition_holdout,3,CNN + mean,6016_DAA_6h@200°C,AA6016,200–230,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_1d,AA6016,200–230,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_8d,AA6016,200–230,0.14285715
+condition_holdout,3,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,200–230,0.14285715
+condition_holdout,3,CNN + mean,6061_DAA_6h@200°C,AA6061,200–230,0.14285715
+condition_holdout,3,CNN + mean,6063_NA_22d,AA6063,200–230,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_3h@180°C,AA6082,200–230,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_6h@180°C,AA6082,200–230,0.14285715
+condition_holdout,3,CNN + mean,6082_W,AA6082,200–230,0.14285715
+condition_holdout,3,CNN + mean,6016_AR+AA_6h@200°C,AA6016,230–270,0.14285715
+condition_holdout,3,CNN + mean,6016_DAA_6h@200°C,AA6016,230–270,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_1d,AA6016,230–270,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_8d,AA6016,230–270,0.14285715
+condition_holdout,3,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,230–270,0.14285715
+condition_holdout,3,CNN + mean,6061_DAA_6h@200°C,AA6061,230–270,0.14285715
+condition_holdout,3,CNN + mean,6063_NA_22d,AA6063,230–270,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_3h@180°C,AA6082,230–270,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_6h@180°C,AA6082,230–270,0.14285715
+condition_holdout,3,CNN + mean,6082_W,AA6082,230–270,0.14285715
+condition_holdout,3,CNN + mean,6016_AR+AA_6h@200°C,AA6016,270–330,0.14285715
+condition_holdout,3,CNN + mean,6016_DAA_6h@200°C,AA6016,270–330,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_1d,AA6016,270–330,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_8d,AA6016,270–330,0.14285715
+condition_holdout,3,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,270–330,0.14285715
+condition_holdout,3,CNN + mean,6061_DAA_6h@200°C,AA6061,270–330,0.14285715
+condition_holdout,3,CNN + mean,6063_NA_22d,AA6063,270–330,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_3h@180°C,AA6082,270–330,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_6h@180°C,AA6082,270–330,0.14285715
+condition_holdout,3,CNN + mean,6082_W,AA6082,270–330,0.14285715
+condition_holdout,3,CNN + mean,6016_AR+AA_6h@200°C,AA6016,330–400,0.14285715
+condition_holdout,3,CNN + mean,6016_DAA_6h@200°C,AA6016,330–400,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_1d,AA6016,330–400,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_8d,AA6016,330–400,0.14285715
+condition_holdout,3,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,330–400,0.14285715
+condition_holdout,3,CNN + mean,6061_DAA_6h@200°C,AA6061,330–400,0.14285715
+condition_holdout,3,CNN + mean,6063_NA_22d,AA6063,330–400,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_3h@180°C,AA6082,330–400,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_6h@180°C,AA6082,330–400,0.14285715
+condition_holdout,3,CNN + mean,6082_W,AA6082,330–400,0.14285715
+condition_holdout,3,CNN + mean,6016_AR+AA_6h@200°C,AA6016,400–580,0.14285715
+condition_holdout,3,CNN + mean,6016_DAA_6h@200°C,AA6016,400–580,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_1d,AA6016,400–580,0.14285715
+condition_holdout,3,CNN + mean,6016_NA_8d,AA6016,400–580,0.14285715
+condition_holdout,3,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,400–580,0.14285715
+condition_holdout,3,CNN + mean,6061_DAA_6h@200°C,AA6061,400–580,0.14285715
+condition_holdout,3,CNN + mean,6063_NA_22d,AA6063,400–580,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_3h@180°C,AA6082,400–580,0.14285715
+condition_holdout,3,CNN + mean,6082_DAA_6h@180°C,AA6082,400–580,0.14285715
+condition_holdout,3,CNN + mean,6082_W,AA6082,400–580,0.14285715
+condition_holdout,3,CNN + attention,6016_AR+AA_6h@200°C,AA6016,50–130,0.11852571
+condition_holdout,3,CNN + attention,6016_DAA_6h@200°C,AA6016,50–130,0.103978
+condition_holdout,3,CNN + attention,6016_NA_1d,AA6016,50–130,0.10133941
+condition_holdout,3,CNN + attention,6016_NA_8d,AA6016,50–130,0.09468266
+condition_holdout,3,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,50–130,0.11068276
+condition_holdout,3,CNN + attention,6061_DAA_6h@200°C,AA6061,50–130,0.124487646
+condition_holdout,3,CNN + attention,6063_NA_22d,AA6063,50–130,0.097382724
+condition_holdout,3,CNN + attention,6082_DAA_3h@180°C,AA6082,50–130,0.11666089
+condition_holdout,3,CNN + attention,6082_DAA_6h@180°C,AA6082,50–130,0.121245235
+condition_holdout,3,CNN + attention,6082_W,AA6082,50–130,0.10344008
+condition_holdout,3,CNN + attention,6016_AR+AA_6h@200°C,AA6016,130–200,0.11691105
+condition_holdout,3,CNN + attention,6016_DAA_6h@200°C,AA6016,130–200,0.10331806
+condition_holdout,3,CNN + attention,6016_NA_1d,AA6016,130–200,0.094890825
+condition_holdout,3,CNN + attention,6016_NA_8d,AA6016,130–200,0.09169956
+condition_holdout,3,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,130–200,0.11108661
+condition_holdout,3,CNN + attention,6061_DAA_6h@200°C,AA6061,130–200,0.12308445
+condition_holdout,3,CNN + attention,6063_NA_22d,AA6063,130–200,0.09597687
+condition_holdout,3,CNN + attention,6082_DAA_3h@180°C,AA6082,130–200,0.11610607
+condition_holdout,3,CNN + attention,6082_DAA_6h@180°C,AA6082,130–200,0.11963376
+condition_holdout,3,CNN + attention,6082_W,AA6082,130–200,0.09299842
+condition_holdout,3,CNN + attention,6016_AR+AA_6h@200°C,AA6016,200–230,0.11607269
+condition_holdout,3,CNN + attention,6016_DAA_6h@200°C,AA6016,200–230,0.103701085
+condition_holdout,3,CNN + attention,6016_NA_1d,AA6016,200–230,0.09826917
+condition_holdout,3,CNN + attention,6016_NA_8d,AA6016,200–230,0.09496039
+condition_holdout,3,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,200–230,0.112338655
+condition_holdout,3,CNN + attention,6061_DAA_6h@200°C,AA6061,200–230,0.12348793
+condition_holdout,3,CNN + attention,6063_NA_22d,AA6063,200–230,0.116863765
+condition_holdout,3,CNN + attention,6082_DAA_3h@180°C,AA6082,200–230,0.13039309
+condition_holdout,3,CNN + attention,6082_DAA_6h@180°C,AA6082,200–230,0.12212954
+condition_holdout,3,CNN + attention,6082_W,AA6082,200–230,0.1124775
+condition_holdout,3,CNN + attention,6016_AR+AA_6h@200°C,AA6016,230–270,0.12158897
+condition_holdout,3,CNN + attention,6016_DAA_6h@200°C,AA6016,230–270,0.1140292
+condition_holdout,3,CNN + attention,6016_NA_1d,AA6016,230–270,0.18067159
+condition_holdout,3,CNN + attention,6016_NA_8d,AA6016,230–270,0.16939563
+condition_holdout,3,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,230–270,0.11997092
+condition_holdout,3,CNN + attention,6061_DAA_6h@200°C,AA6061,230–270,0.13084799
+condition_holdout,3,CNN + attention,6063_NA_22d,AA6063,230–270,0.12135837
+condition_holdout,3,CNN + attention,6082_DAA_3h@180°C,AA6082,230–270,0.15093195
+condition_holdout,3,CNN + attention,6082_DAA_6h@180°C,AA6082,230–270,0.15015182
+condition_holdout,3,CNN + attention,6082_W,AA6082,230–270,0.2685663
+condition_holdout,3,CNN + attention,6016_AR+AA_6h@200°C,AA6016,270–330,0.1292982
+condition_holdout,3,CNN + attention,6016_DAA_6h@200°C,AA6016,270–330,0.17589496
+condition_holdout,3,CNN + attention,6016_NA_1d,AA6016,270–330,0.2528439
+condition_holdout,3,CNN + attention,6016_NA_8d,AA6016,270–330,0.24488969
+condition_holdout,3,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,270–330,0.23556302
+condition_holdout,3,CNN + attention,6061_DAA_6h@200°C,AA6061,270–330,0.21817236
+condition_holdout,3,CNN + attention,6063_NA_22d,AA6063,270–330,0.35584643
+condition_holdout,3,CNN + attention,6082_DAA_3h@180°C,AA6082,270–330,0.20931701
+condition_holdout,3,CNN + attention,6082_DAA_6h@180°C,AA6082,270–330,0.21739702
+condition_holdout,3,CNN + attention,6082_W,AA6082,270–330,0.21138668
+condition_holdout,3,CNN + attention,6016_AR+AA_6h@200°C,AA6016,330–400,0.11777594
+condition_holdout,3,CNN + attention,6016_DAA_6h@200°C,AA6016,330–400,0.22318077
+condition_holdout,3,CNN + attention,6016_NA_1d,AA6016,330–400,0.14692295
+condition_holdout,3,CNN + attention,6016_NA_8d,AA6016,330–400,0.1851592
+condition_holdout,3,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,330–400,0.17312507
+condition_holdout,3,CNN + attention,6061_DAA_6h@200°C,AA6061,330–400,0.1297375
+condition_holdout,3,CNN + attention,6063_NA_22d,AA6063,330–400,0.097707786
+condition_holdout,3,CNN + attention,6082_DAA_3h@180°C,AA6082,330–400,0.13946538
+condition_holdout,3,CNN + attention,6082_DAA_6h@180°C,AA6082,330–400,0.12647171
+condition_holdout,3,CNN + attention,6082_W,AA6082,330–400,0.09693544
+condition_holdout,3,CNN + attention,6016_AR+AA_6h@200°C,AA6016,400–580,0.27982745
+condition_holdout,3,CNN + attention,6016_DAA_6h@200°C,AA6016,400–580,0.175898
+condition_holdout,3,CNN + attention,6016_NA_1d,AA6016,400–580,0.12506212
+condition_holdout,3,CNN + attention,6016_NA_8d,AA6016,400–580,0.11921281
+condition_holdout,3,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,400–580,0.13723294
+condition_holdout,3,CNN + attention,6061_DAA_6h@200°C,AA6061,400–580,0.15018211
+condition_holdout,3,CNN + attention,6063_NA_22d,AA6063,400–580,0.114864014
+condition_holdout,3,CNN + attention,6082_DAA_3h@180°C,AA6082,400–580,0.1371256
+condition_holdout,3,CNN + attention,6082_DAA_6h@180°C,AA6082,400–580,0.14297096
+condition_holdout,3,CNN + attention,6082_W,AA6082,400–580,0.11419558
+condition_holdout,3,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,50–130,0.1224677
+condition_holdout,3,CNN + phase attention,6016_DAA_6h@200°C,AA6016,50–130,0.115596086
+condition_holdout,3,CNN + phase attention,6016_NA_1d,AA6016,50–130,0.105518855
+condition_holdout,3,CNN + phase attention,6016_NA_8d,AA6016,50–130,0.09922773
+condition_holdout,3,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,50–130,0.11515694
+condition_holdout,3,CNN + phase attention,6061_DAA_6h@200°C,AA6061,50–130,0.12754415
+condition_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,50–130,0.09246709
+condition_holdout,3,CNN + phase attention,6082_DAA_3h@180°C,AA6082,50–130,0.1163731
+condition_holdout,3,CNN + phase attention,6082_DAA_6h@180°C,AA6082,50–130,0.120732784
+condition_holdout,3,CNN + phase attention,6082_W,AA6082,50–130,0.09412187
+condition_holdout,3,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,130–200,0.11709591
+condition_holdout,3,CNN + phase attention,6016_DAA_6h@200°C,AA6016,130–200,0.11118841
+condition_holdout,3,CNN + phase attention,6016_NA_1d,AA6016,130–200,0.100969195
+condition_holdout,3,CNN + phase attention,6016_NA_8d,AA6016,130–200,0.096073546
+condition_holdout,3,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,130–200,0.110518254
+condition_holdout,3,CNN + phase attention,6061_DAA_6h@200°C,AA6061,130–200,0.121627904
+condition_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,130–200,0.08811426
+condition_holdout,3,CNN + phase attention,6082_DAA_3h@180°C,AA6082,130–200,0.1119144
+condition_holdout,3,CNN + phase attention,6082_DAA_6h@180°C,AA6082,130–200,0.11514136
+condition_holdout,3,CNN + phase attention,6082_W,AA6082,130–200,0.08814007
+condition_holdout,3,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,200–230,0.11423212
+condition_holdout,3,CNN + phase attention,6016_DAA_6h@200°C,AA6016,200–230,0.10947732
+condition_holdout,3,CNN + phase attention,6016_NA_1d,AA6016,200–230,0.10429245
+condition_holdout,3,CNN + phase attention,6016_NA_8d,AA6016,200–230,0.098281085
+condition_holdout,3,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,200–230,0.10930351
+condition_holdout,3,CNN + phase attention,6061_DAA_6h@200°C,AA6061,200–230,0.118994415
+condition_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,200–230,0.11790874
+condition_holdout,3,CNN + phase attention,6082_DAA_3h@180°C,AA6082,200–230,0.120693095
+condition_holdout,3,CNN + phase attention,6082_DAA_6h@180°C,AA6082,200–230,0.11733457
+condition_holdout,3,CNN + phase attention,6082_W,AA6082,200–230,0.09933708
+condition_holdout,3,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,230–270,0.23456796
+condition_holdout,3,CNN + phase attention,6016_DAA_6h@200°C,AA6016,230–270,0.2287845
+condition_holdout,3,CNN + phase attention,6016_NA_1d,AA6016,230–270,0.26323977
+condition_holdout,3,CNN + phase attention,6016_NA_8d,AA6016,230–270,0.2531831
+condition_holdout,3,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,230–270,0.22920911
+condition_holdout,3,CNN + phase attention,6061_DAA_6h@200°C,AA6061,230–270,0.24868388
+condition_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,230–270,0.22458406
+condition_holdout,3,CNN + phase attention,6082_DAA_3h@180°C,AA6082,230–270,0.28541312
+condition_holdout,3,CNN + phase attention,6082_DAA_6h@180°C,AA6082,230–270,0.27786252
+condition_holdout,3,CNN + phase attention,6082_W,AA6082,230–270,0.39570954
+condition_holdout,3,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,270–330,0.120644264
+condition_holdout,3,CNN + phase attention,6016_DAA_6h@200°C,AA6016,270–330,0.1349295
+condition_holdout,3,CNN + phase attention,6016_NA_1d,AA6016,270–330,0.1792864
+condition_holdout,3,CNN + phase attention,6016_NA_8d,AA6016,270–330,0.19814658
+condition_holdout,3,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,270–330,0.1707818
+condition_holdout,3,CNN + phase attention,6061_DAA_6h@200°C,AA6061,270–330,0.14154573
+condition_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,270–330,0.28460386
+condition_holdout,3,CNN + phase attention,6082_DAA_3h@180°C,AA6082,270–330,0.13579363
+condition_holdout,3,CNN + phase attention,6082_DAA_6h@180°C,AA6082,270–330,0.13966833
+condition_holdout,3,CNN + phase attention,6082_W,AA6082,270–330,0.14022876
+condition_holdout,3,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,330–400,0.110689886
+condition_holdout,3,CNN + phase attention,6016_DAA_6h@200°C,AA6016,330–400,0.13930045
+condition_holdout,3,CNN + phase attention,6016_NA_1d,AA6016,330–400,0.117001586
+condition_holdout,3,CNN + phase attention,6016_NA_8d,AA6016,330–400,0.14046173
+condition_holdout,3,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,330–400,0.12561743
+condition_holdout,3,CNN + phase attention,6061_DAA_6h@200°C,AA6061,330–400,0.11478128
+condition_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,330–400,0.09334581
+condition_holdout,3,CNN + phase attention,6082_DAA_3h@180°C,AA6082,330–400,0.1092911
+condition_holdout,3,CNN + phase attention,6082_DAA_6h@180°C,AA6082,330–400,0.10859227
+condition_holdout,3,CNN + phase attention,6082_W,AA6082,330–400,0.084710814
+condition_holdout,3,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,400–580,0.18030216
+condition_holdout,3,CNN + phase attention,6016_DAA_6h@200°C,AA6016,400–580,0.16072375
+condition_holdout,3,CNN + phase attention,6016_NA_1d,AA6016,400–580,0.12969168
+condition_holdout,3,CNN + phase attention,6016_NA_8d,AA6016,400–580,0.11462621
+condition_holdout,3,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,400–580,0.13941298
+condition_holdout,3,CNN + phase attention,6061_DAA_6h@200°C,AA6061,400–580,0.12682267
+condition_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,400–580,0.09897614
+condition_holdout,3,CNN + phase attention,6082_DAA_3h@180°C,AA6082,400–580,0.12052157
+condition_holdout,3,CNN + phase attention,6082_DAA_6h@180°C,AA6082,400–580,0.12066817
+condition_holdout,3,CNN + phase attention,6082_W,AA6082,400–580,0.09775186
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@180°C,AA6016,50–130,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@200°C,AA6016,50–130,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_35min@185°C,AA6016,50–130,0.14285715
+condition_holdout,4,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,50–130,0.14285715
+condition_holdout,4,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,50–130,0.14285715
+condition_holdout,4,CNN + mean,6061_NA_22d,AA6061,50–130,0.14285715
+condition_holdout,4,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,50–130,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,50–130,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,50–130,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,50–130,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@180°C,AA6016,130–200,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@200°C,AA6016,130–200,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_35min@185°C,AA6016,130–200,0.14285715
+condition_holdout,4,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,130–200,0.14285715
+condition_holdout,4,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,130–200,0.14285715
+condition_holdout,4,CNN + mean,6061_NA_22d,AA6061,130–200,0.14285715
+condition_holdout,4,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,130–200,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,130–200,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,130–200,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,130–200,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@180°C,AA6016,200–230,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@200°C,AA6016,200–230,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_35min@185°C,AA6016,200–230,0.14285715
+condition_holdout,4,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,200–230,0.14285715
+condition_holdout,4,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,200–230,0.14285715
+condition_holdout,4,CNN + mean,6061_NA_22d,AA6061,200–230,0.14285715
+condition_holdout,4,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,200–230,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,200–230,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,200–230,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,200–230,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@180°C,AA6016,230–270,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@200°C,AA6016,230–270,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_35min@185°C,AA6016,230–270,0.14285715
+condition_holdout,4,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,230–270,0.14285715
+condition_holdout,4,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,230–270,0.14285715
+condition_holdout,4,CNN + mean,6061_NA_22d,AA6061,230–270,0.14285715
+condition_holdout,4,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,230–270,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,230–270,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,230–270,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,230–270,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@180°C,AA6016,270–330,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@200°C,AA6016,270–330,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_35min@185°C,AA6016,270–330,0.14285715
+condition_holdout,4,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,270–330,0.14285715
+condition_holdout,4,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,270–330,0.14285715
+condition_holdout,4,CNN + mean,6061_NA_22d,AA6061,270–330,0.14285715
+condition_holdout,4,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,270–330,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,270–330,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,270–330,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,270–330,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@180°C,AA6016,330–400,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@200°C,AA6016,330–400,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_35min@185°C,AA6016,330–400,0.14285715
+condition_holdout,4,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,330–400,0.14285715
+condition_holdout,4,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,330–400,0.14285715
+condition_holdout,4,CNN + mean,6061_NA_22d,AA6061,330–400,0.14285715
+condition_holdout,4,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,330–400,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,330–400,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,330–400,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,330–400,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@180°C,AA6016,400–580,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_1h@200°C,AA6016,400–580,0.14285715
+condition_holdout,4,CNN + mean,6016_AR+AA_35min@185°C,AA6016,400–580,0.14285715
+condition_holdout,4,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,400–580,0.14285715
+condition_holdout,4,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,400–580,0.14285715
+condition_holdout,4,CNN + mean,6061_NA_22d,AA6061,400–580,0.14285715
+condition_holdout,4,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,400–580,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,400–580,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,400–580,0.14285715
+condition_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,400–580,0.14285715
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@180°C,AA6016,50–130,0.13770337
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@200°C,AA6016,50–130,0.13684022
+condition_holdout,4,CNN + attention,6016_AR+AA_35min@185°C,AA6016,50–130,0.13646144
+condition_holdout,4,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,50–130,0.12277778
+condition_holdout,4,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,50–130,0.12327435
+condition_holdout,4,CNN + attention,6061_NA_22d,AA6061,50–130,0.11629488
+condition_holdout,4,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,50–130,0.1298085
+condition_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,50–130,0.15250985
+condition_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,50–130,0.132904
+condition_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,50–130,0.13869564
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@180°C,AA6016,130–200,0.14282049
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@200°C,AA6016,130–200,0.13867228
+condition_holdout,4,CNN + attention,6016_AR+AA_35min@185°C,AA6016,130–200,0.14261591
+condition_holdout,4,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,130–200,0.121029206
+condition_holdout,4,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,130–200,0.12415606
+condition_holdout,4,CNN + attention,6061_NA_22d,AA6061,130–200,0.12025943
+condition_holdout,4,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,130–200,0.12806104
+condition_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,130–200,0.14769167
+condition_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,130–200,0.13074051
+condition_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,130–200,0.13618326
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@180°C,AA6016,200–230,0.14510494
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@200°C,AA6016,200–230,0.14086686
+condition_holdout,4,CNN + attention,6016_AR+AA_35min@185°C,AA6016,200–230,0.14787696
+condition_holdout,4,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,200–230,0.12936048
+condition_holdout,4,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,200–230,0.12506776
+condition_holdout,4,CNN + attention,6061_NA_22d,AA6061,200–230,0.111109085
+condition_holdout,4,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,200–230,0.14213891
+condition_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,200–230,0.1490079
+condition_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,200–230,0.14252603
+condition_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,200–230,0.14913678
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@180°C,AA6016,230–270,0.14665724
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@200°C,AA6016,230–270,0.14490663
+condition_holdout,4,CNN + attention,6016_AR+AA_35min@185°C,AA6016,230–270,0.15484683
+condition_holdout,4,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,230–270,0.18822496
+condition_holdout,4,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,230–270,0.12776439
+condition_holdout,4,CNN + attention,6061_NA_22d,AA6061,230–270,0.18032849
+condition_holdout,4,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,230–270,0.12160322
+condition_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,230–270,0.13297352
+condition_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,230–270,0.11647582
+condition_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,230–270,0.120282896
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@180°C,AA6016,270–330,0.15196739
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@200°C,AA6016,270–330,0.15714143
+condition_holdout,4,CNN + attention,6016_AR+AA_35min@185°C,AA6016,270–330,0.14855869
+condition_holdout,4,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,270–330,0.15196799
+condition_holdout,4,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,270–330,0.19661999
+condition_holdout,4,CNN + attention,6061_NA_22d,AA6061,270–330,0.22235303
+condition_holdout,4,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,270–330,0.2055602
+condition_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,270–330,0.122662775
+condition_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,270–330,0.21331732
+condition_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,270–330,0.18805312
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@180°C,AA6016,330–400,0.1633281
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@200°C,AA6016,330–400,0.17044854
+condition_holdout,4,CNN + attention,6016_AR+AA_35min@185°C,AA6016,330–400,0.15792882
+condition_holdout,4,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,330–400,0.16936822
+condition_holdout,4,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,330–400,0.15091
+condition_holdout,4,CNN + attention,6061_NA_22d,AA6061,330–400,0.11421233
+condition_holdout,4,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,330–400,0.11635969
+condition_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,330–400,0.11821178
+condition_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,330–400,0.112014115
+condition_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,330–400,0.115033686
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@180°C,AA6016,400–580,0.11241842
+condition_holdout,4,CNN + attention,6016_AR+AA_1h@200°C,AA6016,400–580,0.111124076
+condition_holdout,4,CNN + attention,6016_AR+AA_35min@185°C,AA6016,400–580,0.11171138
+condition_holdout,4,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,400–580,0.11727134
+condition_holdout,4,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,400–580,0.15220743
+condition_holdout,4,CNN + attention,6061_NA_22d,AA6061,400–580,0.1354428
+condition_holdout,4,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,400–580,0.15646838
+condition_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,400–580,0.17694257
+condition_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,400–580,0.1520222
+condition_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,400–580,0.15261467
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,50–130,0.1326776
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,50–130,0.1328964
+condition_holdout,4,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,50–130,0.1276802
+condition_holdout,4,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,50–130,0.1359672
+condition_holdout,4,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,50–130,0.13204268
+condition_holdout,4,CNN + phase attention,6061_NA_22d,AA6061,50–130,0.12466342
+condition_holdout,4,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,50–130,0.14046688
+condition_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,50–130,0.13286448
+condition_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,50–130,0.13921092
+condition_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,50–130,0.13825828
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,130–200,0.13239044
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,130–200,0.13313077
+condition_holdout,4,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,130–200,0.1297646
+condition_holdout,4,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,130–200,0.1353711
+condition_holdout,4,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,130–200,0.131963
+condition_holdout,4,CNN + phase attention,6061_NA_22d,AA6061,130–200,0.11660224
+condition_holdout,4,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,130–200,0.13972835
+condition_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,130–200,0.13269156
+condition_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,130–200,0.13792823
+condition_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,130–200,0.13720454
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,200–230,0.12928653
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,200–230,0.12553369
+condition_holdout,4,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,200–230,0.12707715
+condition_holdout,4,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,200–230,0.13829869
+condition_holdout,4,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,200–230,0.12806475
+condition_holdout,4,CNN + phase attention,6061_NA_22d,AA6061,200–230,0.11412368
+condition_holdout,4,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,200–230,0.12909387
+condition_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,200–230,0.12746479
+condition_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,200–230,0.120272994
+condition_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,200–230,0.12031127
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,230–270,0.27788097
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,230–270,0.27469113
+condition_holdout,4,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,230–270,0.29532441
+condition_holdout,4,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,230–270,0.24216314
+condition_holdout,4,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,230–270,0.26537967
+condition_holdout,4,CNN + phase attention,6061_NA_22d,AA6061,230–270,0.3190069
+condition_holdout,4,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,230–270,0.23626564
+condition_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,230–270,0.24937479
+condition_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,230–270,0.2399661
+condition_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,230–270,0.24085088
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,270–330,0.11080467
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,270–330,0.115306474
+condition_holdout,4,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,270–330,0.10779508
+condition_holdout,4,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,270–330,0.12728819
+condition_holdout,4,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,270–330,0.12117911
+condition_holdout,4,CNN + phase attention,6061_NA_22d,AA6061,270–330,0.11123649
+condition_holdout,4,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,270–330,0.1248137
+condition_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,270–330,0.1260866
+condition_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,270–330,0.12644883
+condition_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,270–330,0.12771662
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,330–400,0.10974019
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,330–400,0.112355
+condition_holdout,4,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,330–400,0.10719919
+condition_holdout,4,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,330–400,0.11423568
+condition_holdout,4,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,330–400,0.11155025
+condition_holdout,4,CNN + phase attention,6061_NA_22d,AA6061,330–400,0.110446446
+condition_holdout,4,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,330–400,0.113804795
+condition_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,330–400,0.12055734
+condition_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,330–400,0.12421433
+condition_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,330–400,0.12498858
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,400–580,0.107219666
+condition_holdout,4,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,400–580,0.10608652
+condition_holdout,4,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,400–580,0.10515941
+condition_holdout,4,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,400–580,0.106676035
+condition_holdout,4,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,400–580,0.10982054
+condition_holdout,4,CNN + phase attention,6061_NA_22d,AA6061,400–580,0.10392085
+condition_holdout,4,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,400–580,0.11582673
+condition_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,400–580,0.110960424
+condition_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,400–580,0.11195862
+condition_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,400–580,0.11066979
+condition_holdout,5,CNN + mean,6016_DAA_1h@180°C,AA6016,50–130,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_1h,AA6016,50–130,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_23d,AA6016,50–130,0.14285715
+condition_holdout,5,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,50–130,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@180°C,AA6061,50–130,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@200°C,AA6061,50–130,0.14285715
+condition_holdout,5,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,50–130,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@180°C,AA6082,50–130,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@190°C,AA6082,50–130,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_24h@190°C,AA6082,50–130,0.14285715
+condition_holdout,5,CNN + mean,6016_DAA_1h@180°C,AA6016,130–200,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_1h,AA6016,130–200,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_23d,AA6016,130–200,0.14285715
+condition_holdout,5,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,130–200,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@180°C,AA6061,130–200,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@200°C,AA6061,130–200,0.14285715
+condition_holdout,5,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,130–200,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@180°C,AA6082,130–200,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@190°C,AA6082,130–200,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_24h@190°C,AA6082,130–200,0.14285715
+condition_holdout,5,CNN + mean,6016_DAA_1h@180°C,AA6016,200–230,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_1h,AA6016,200–230,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_23d,AA6016,200–230,0.14285715
+condition_holdout,5,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,200–230,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@180°C,AA6061,200–230,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@200°C,AA6061,200–230,0.14285715
+condition_holdout,5,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,200–230,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@180°C,AA6082,200–230,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@190°C,AA6082,200–230,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_24h@190°C,AA6082,200–230,0.14285715
+condition_holdout,5,CNN + mean,6016_DAA_1h@180°C,AA6016,230–270,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_1h,AA6016,230–270,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_23d,AA6016,230–270,0.14285715
+condition_holdout,5,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,230–270,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@180°C,AA6061,230–270,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@200°C,AA6061,230–270,0.14285715
+condition_holdout,5,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,230–270,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@180°C,AA6082,230–270,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@190°C,AA6082,230–270,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_24h@190°C,AA6082,230–270,0.14285715
+condition_holdout,5,CNN + mean,6016_DAA_1h@180°C,AA6016,270–330,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_1h,AA6016,270–330,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_23d,AA6016,270–330,0.14285715
+condition_holdout,5,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,270–330,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@180°C,AA6061,270–330,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@200°C,AA6061,270–330,0.14285715
+condition_holdout,5,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,270–330,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@180°C,AA6082,270–330,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@190°C,AA6082,270–330,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_24h@190°C,AA6082,270–330,0.14285715
+condition_holdout,5,CNN + mean,6016_DAA_1h@180°C,AA6016,330–400,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_1h,AA6016,330–400,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_23d,AA6016,330–400,0.14285715
+condition_holdout,5,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,330–400,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@180°C,AA6061,330–400,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@200°C,AA6061,330–400,0.14285715
+condition_holdout,5,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,330–400,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@180°C,AA6082,330–400,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@190°C,AA6082,330–400,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_24h@190°C,AA6082,330–400,0.14285715
+condition_holdout,5,CNN + mean,6016_DAA_1h@180°C,AA6016,400–580,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_1h,AA6016,400–580,0.14285715
+condition_holdout,5,CNN + mean,6016_NA_23d,AA6016,400–580,0.14285715
+condition_holdout,5,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,400–580,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@180°C,AA6061,400–580,0.14285715
+condition_holdout,5,CNN + mean,6061_DAA_1h@200°C,AA6061,400–580,0.14285715
+condition_holdout,5,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,400–580,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@180°C,AA6082,400–580,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_1h@190°C,AA6082,400–580,0.14285715
+condition_holdout,5,CNN + mean,6082_DAA_24h@190°C,AA6082,400–580,0.14285715
+condition_holdout,5,CNN + attention,6016_DAA_1h@180°C,AA6016,50–130,0.13210098
+condition_holdout,5,CNN + attention,6016_NA_1h,AA6016,50–130,0.12623845
+condition_holdout,5,CNN + attention,6016_NA_23d,AA6016,50–130,0.124456875
+condition_holdout,5,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,50–130,0.13273825
+condition_holdout,5,CNN + attention,6061_DAA_1h@180°C,AA6061,50–130,0.13320877
+condition_holdout,5,CNN + attention,6061_DAA_1h@200°C,AA6061,50–130,0.1336666
+condition_holdout,5,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,50–130,0.13176651
+condition_holdout,5,CNN + attention,6082_DAA_1h@180°C,AA6082,50–130,0.13459462
+condition_holdout,5,CNN + attention,6082_DAA_1h@190°C,AA6082,50–130,0.13470457
+condition_holdout,5,CNN + attention,6082_DAA_24h@190°C,AA6082,50–130,0.13746826
+condition_holdout,5,CNN + attention,6016_DAA_1h@180°C,AA6016,130–200,0.13185613
+condition_holdout,5,CNN + attention,6016_NA_1h,AA6016,130–200,0.124387495
+condition_holdout,5,CNN + attention,6016_NA_23d,AA6016,130–200,0.12438372
+condition_holdout,5,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,130–200,0.13294406
+condition_holdout,5,CNN + attention,6061_DAA_1h@180°C,AA6061,130–200,0.13268393
+condition_holdout,5,CNN + attention,6061_DAA_1h@200°C,AA6061,130–200,0.1330043
+condition_holdout,5,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,130–200,0.13116424
+condition_holdout,5,CNN + attention,6082_DAA_1h@180°C,AA6082,130–200,0.13415872
+condition_holdout,5,CNN + attention,6082_DAA_1h@190°C,AA6082,130–200,0.13415907
+condition_holdout,5,CNN + attention,6082_DAA_24h@190°C,AA6082,130–200,0.13680266
+condition_holdout,5,CNN + attention,6016_DAA_1h@180°C,AA6016,200–230,0.13172826
+condition_holdout,5,CNN + attention,6016_NA_1h,AA6016,200–230,0.13116096
+condition_holdout,5,CNN + attention,6016_NA_23d,AA6016,200–230,0.12546043
+condition_holdout,5,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,200–230,0.13250412
+condition_holdout,5,CNN + attention,6061_DAA_1h@180°C,AA6061,200–230,0.13243574
+condition_holdout,5,CNN + attention,6061_DAA_1h@200°C,AA6061,200–230,0.13324265
+condition_holdout,5,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,200–230,0.13120322
+condition_holdout,5,CNN + attention,6082_DAA_1h@180°C,AA6082,200–230,0.13406534
+condition_holdout,5,CNN + attention,6082_DAA_1h@190°C,AA6082,200–230,0.13443586
+condition_holdout,5,CNN + attention,6082_DAA_24h@190°C,AA6082,200–230,0.13795544
+condition_holdout,5,CNN + attention,6016_DAA_1h@180°C,AA6016,230–270,0.13552748
+condition_holdout,5,CNN + attention,6016_NA_1h,AA6016,230–270,0.18293719
+condition_holdout,5,CNN + attention,6016_NA_23d,AA6016,230–270,0.17338306
+condition_holdout,5,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,230–270,0.13867618
+condition_holdout,5,CNN + attention,6061_DAA_1h@180°C,AA6061,230–270,0.13766706
+condition_holdout,5,CNN + attention,6061_DAA_1h@200°C,AA6061,230–270,0.13826142
+condition_holdout,5,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,230–270,0.1437214
+condition_holdout,5,CNN + attention,6082_DAA_1h@180°C,AA6082,230–270,0.13635157
+condition_holdout,5,CNN + attention,6082_DAA_1h@190°C,AA6082,230–270,0.13784964
+condition_holdout,5,CNN + attention,6082_DAA_24h@190°C,AA6082,230–270,0.14119299
+condition_holdout,5,CNN + attention,6016_DAA_1h@180°C,AA6016,270–330,0.15947187
+condition_holdout,5,CNN + attention,6016_NA_1h,AA6016,270–330,0.15005922
+condition_holdout,5,CNN + attention,6016_NA_23d,AA6016,270–330,0.16567935
+condition_holdout,5,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,270–330,0.15315513
+condition_holdout,5,CNN + attention,6061_DAA_1h@180°C,AA6061,270–330,0.16322331
+condition_holdout,5,CNN + attention,6061_DAA_1h@200°C,AA6061,270–330,0.16052525
+condition_holdout,5,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,270–330,0.1638923
+condition_holdout,5,CNN + attention,6082_DAA_1h@180°C,AA6082,270–330,0.16276973
+condition_holdout,5,CNN + attention,6082_DAA_1h@190°C,AA6082,270–330,0.15947835
+condition_holdout,5,CNN + attention,6082_DAA_24h@190°C,AA6082,270–330,0.1392777
+condition_holdout,5,CNN + attention,6016_DAA_1h@180°C,AA6016,330–400,0.14131762
+condition_holdout,5,CNN + attention,6016_NA_1h,AA6016,330–400,0.13094975
+condition_holdout,5,CNN + attention,6016_NA_23d,AA6016,330–400,0.13708144
+condition_holdout,5,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,330–400,0.14722513
+condition_holdout,5,CNN + attention,6061_DAA_1h@180°C,AA6061,330–400,0.13447864
+condition_holdout,5,CNN + attention,6061_DAA_1h@200°C,AA6061,330–400,0.1344973
+condition_holdout,5,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,330–400,0.13850228
+condition_holdout,5,CNN + attention,6082_DAA_1h@180°C,AA6082,330–400,0.13511918
+condition_holdout,5,CNN + attention,6082_DAA_1h@190°C,AA6082,330–400,0.13611774
+condition_holdout,5,CNN + attention,6082_DAA_24h@190°C,AA6082,330–400,0.13975447
+condition_holdout,5,CNN + attention,6016_DAA_1h@180°C,AA6016,400–580,0.16799767
+condition_holdout,5,CNN + attention,6016_NA_1h,AA6016,400–580,0.15426691
+condition_holdout,5,CNN + attention,6016_NA_23d,AA6016,400–580,0.14955513
+condition_holdout,5,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,400–580,0.16275711
+condition_holdout,5,CNN + attention,6061_DAA_1h@180°C,AA6061,400–580,0.16630252
+condition_holdout,5,CNN + attention,6061_DAA_1h@200°C,AA6061,400–580,0.1668024
+condition_holdout,5,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,400–580,0.15975006
+condition_holdout,5,CNN + attention,6082_DAA_1h@180°C,AA6082,400–580,0.1629409
+condition_holdout,5,CNN + attention,6082_DAA_1h@190°C,AA6082,400–580,0.16325474
+condition_holdout,5,CNN + attention,6082_DAA_24h@190°C,AA6082,400–580,0.16754848
+condition_holdout,5,CNN + phase attention,6016_DAA_1h@180°C,AA6016,50–130,0.11923212
+condition_holdout,5,CNN + phase attention,6016_NA_1h,AA6016,50–130,0.110404015
+condition_holdout,5,CNN + phase attention,6016_NA_23d,AA6016,50–130,0.11022949
+condition_holdout,5,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,50–130,0.11966127
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@180°C,AA6061,50–130,0.11965135
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@200°C,AA6061,50–130,0.11983085
+condition_holdout,5,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,50–130,0.11825395
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@180°C,AA6082,50–130,0.12061285
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@190°C,AA6082,50–130,0.12053251
+condition_holdout,5,CNN + phase attention,6082_DAA_24h@190°C,AA6082,50–130,0.122202344
+condition_holdout,5,CNN + phase attention,6016_DAA_1h@180°C,AA6016,130–200,0.11899627
+condition_holdout,5,CNN + phase attention,6016_NA_1h,AA6016,130–200,0.10926449
+condition_holdout,5,CNN + phase attention,6016_NA_23d,AA6016,130–200,0.11010034
+condition_holdout,5,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,130–200,0.119567044
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@180°C,AA6061,130–200,0.119168095
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@200°C,AA6061,130–200,0.119205505
+condition_holdout,5,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,130–200,0.11764344
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@180°C,AA6082,130–200,0.120191716
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@190°C,AA6082,130–200,0.12001306
+condition_holdout,5,CNN + phase attention,6082_DAA_24h@190°C,AA6082,130–200,0.12161597
+condition_holdout,5,CNN + phase attention,6016_DAA_1h@180°C,AA6016,200–230,0.11889266
+condition_holdout,5,CNN + phase attention,6016_NA_1h,AA6016,200–230,0.11190379
+condition_holdout,5,CNN + phase attention,6016_NA_23d,AA6016,200–230,0.1102412
+condition_holdout,5,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,200–230,0.119499356
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@180°C,AA6061,200–230,0.11902317
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@200°C,AA6061,200–230,0.11956078
+condition_holdout,5,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,200–230,0.11772693
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@180°C,AA6082,200–230,0.12002317
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@190°C,AA6082,200–230,0.1204203
+condition_holdout,5,CNN + phase attention,6082_DAA_24h@190°C,AA6082,200–230,0.12242776
+condition_holdout,5,CNN + phase attention,6016_DAA_1h@180°C,AA6016,230–270,0.23997861
+condition_holdout,5,CNN + phase attention,6016_NA_1h,AA6016,230–270,0.3014856
+condition_holdout,5,CNN + phase attention,6016_NA_23d,AA6016,230–270,0.28642687
+condition_holdout,5,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,230–270,0.24356242
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@180°C,AA6061,230–270,0.24199127
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@200°C,AA6061,230–270,0.24325985
+condition_holdout,5,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,230–270,0.24858175
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@180°C,AA6082,230–270,0.24165957
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@190°C,AA6082,230–270,0.24349539
+condition_holdout,5,CNN + phase attention,6082_DAA_24h@190°C,AA6082,230–270,0.24732888
+condition_holdout,5,CNN + phase attention,6016_DAA_1h@180°C,AA6016,270–330,0.13497259
+condition_holdout,5,CNN + phase attention,6016_NA_1h,AA6016,270–330,0.1259739
+condition_holdout,5,CNN + phase attention,6016_NA_23d,AA6016,270–330,0.13966908
+condition_holdout,5,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,270–330,0.13006473
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@180°C,AA6061,270–330,0.13847575
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@200°C,AA6061,270–330,0.13642438
+condition_holdout,5,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,270–330,0.13966739
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@180°C,AA6082,270–330,0.13834614
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@190°C,AA6082,270–330,0.13573374
+condition_holdout,5,CNN + phase attention,6082_DAA_24h@190°C,AA6082,270–330,0.122580566
+condition_holdout,5,CNN + phase attention,6016_DAA_1h@180°C,AA6016,330–400,0.12371891
+condition_holdout,5,CNN + phase attention,6016_NA_1h,AA6016,330–400,0.11236206
+condition_holdout,5,CNN + phase attention,6016_NA_23d,AA6016,330–400,0.11755372
+condition_holdout,5,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,330–400,0.12791103
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@180°C,AA6061,330–400,0.11995119
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@200°C,AA6061,330–400,0.11991147
+condition_holdout,5,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,330–400,0.12251999
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@180°C,AA6082,330–400,0.120582305
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@190°C,AA6082,330–400,0.12107035
+condition_holdout,5,CNN + phase attention,6082_DAA_24h@190°C,AA6082,330–400,0.12261691
+condition_holdout,5,CNN + phase attention,6016_DAA_1h@180°C,AA6016,400–580,0.14420885
+condition_holdout,5,CNN + phase attention,6016_NA_1h,AA6016,400–580,0.12860616
+condition_holdout,5,CNN + phase attention,6016_NA_23d,AA6016,400–580,0.1257793
+condition_holdout,5,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,400–580,0.13973415
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@180°C,AA6061,400–580,0.14173919
+condition_holdout,5,CNN + phase attention,6061_DAA_1h@200°C,AA6061,400–580,0.14180715
+condition_holdout,5,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,400–580,0.13560651
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@180°C,AA6082,400–580,0.1385843
+condition_holdout,5,CNN + phase attention,6082_DAA_1h@190°C,AA6082,400–580,0.13873465
+condition_holdout,5,CNN + phase attention,6082_DAA_24h@190°C,AA6082,400–580,0.14122759
+alloy_holdout,1,CNN + mean,6016_AR,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@180°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@200°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_35min@185°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_6h@200°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@180°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_35min@185°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_6h@200°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1d,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1h,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_23d,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_4h,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_8d,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA_5h@100°C,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_W,AA6016,50–130,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@180°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@200°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_35min@185°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_6h@200°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@180°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_35min@185°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_6h@200°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1d,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1h,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_23d,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_4h,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_8d,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA_5h@100°C,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_W,AA6016,130–200,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@180°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@200°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_35min@185°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_6h@200°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@180°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_35min@185°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_6h@200°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1d,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1h,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_23d,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_4h,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_8d,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA_5h@100°C,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_W,AA6016,200–230,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@180°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@200°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_35min@185°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_6h@200°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@180°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_35min@185°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_6h@200°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1d,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1h,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_23d,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_4h,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_8d,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA_5h@100°C,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_W,AA6016,230–270,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@180°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@200°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_35min@185°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_6h@200°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@180°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_35min@185°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_6h@200°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1d,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1h,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_23d,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_4h,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_8d,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA_5h@100°C,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_W,AA6016,270–330,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@180°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@200°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_35min@185°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_6h@200°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@180°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_35min@185°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_6h@200°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1d,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1h,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_23d,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_4h,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_8d,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA_5h@100°C,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_W,AA6016,330–400,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@180°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_1h@200°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_35min@185°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_AR+AA_6h@200°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@180°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_1h@200°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_35min@185°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_DAA_6h@200°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@180°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_1h@200°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_35min@185°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA+AA_8d_6h@200°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1d,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_1h,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_23d,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_4h,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_NA_8d,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@180°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_1h@200°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA+AA_5h@100°C_35min@185°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_PA_5h@100°C,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + mean,6016_W,AA6016,400–580,0.14285715
+alloy_holdout,1,CNN + attention,6016_AR,AA6016,50–130,0.089856364
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@180°C,AA6016,50–130,0.09470263
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@200°C,AA6016,50–130,0.10051715
+alloy_holdout,1,CNN + attention,6016_AR+AA_35min@185°C,AA6016,50–130,0.093073785
+alloy_holdout,1,CNN + attention,6016_AR+AA_6h@200°C,AA6016,50–130,0.12569936
+alloy_holdout,1,CNN + attention,6016_DAA_1h@180°C,AA6016,50–130,0.09708255
+alloy_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,50–130,0.096872576
+alloy_holdout,1,CNN + attention,6016_DAA_35min@185°C,AA6016,50–130,0.09487208
+alloy_holdout,1,CNN + attention,6016_DAA_6h@200°C,AA6016,50–130,0.09441515
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,50–130,0.10270709
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,50–130,0.10049393
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,50–130,0.08856078
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,50–130,0.10356771
+alloy_holdout,1,CNN + attention,6016_NA_1d,AA6016,50–130,0.087317884
+alloy_holdout,1,CNN + attention,6016_NA_1h,AA6016,50–130,0.09062267
+alloy_holdout,1,CNN + attention,6016_NA_23d,AA6016,50–130,0.083643444
+alloy_holdout,1,CNN + attention,6016_NA_4h,AA6016,50–130,0.092436574
+alloy_holdout,1,CNN + attention,6016_NA_8d,AA6016,50–130,0.08115999
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,50–130,0.109911524
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,50–130,0.09545651
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,50–130,0.09672121
+alloy_holdout,1,CNN + attention,6016_PA_5h@100°C,AA6016,50–130,0.099843085
+alloy_holdout,1,CNN + attention,6016_W,AA6016,50–130,0.08845407
+alloy_holdout,1,CNN + attention,6016_AR,AA6016,130–200,0.088333406
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@180°C,AA6016,130–200,0.09652954
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@200°C,AA6016,130–200,0.10099754
+alloy_holdout,1,CNN + attention,6016_AR+AA_35min@185°C,AA6016,130–200,0.095136344
+alloy_holdout,1,CNN + attention,6016_AR+AA_6h@200°C,AA6016,130–200,0.12525186
+alloy_holdout,1,CNN + attention,6016_DAA_1h@180°C,AA6016,130–200,0.09669298
+alloy_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,130–200,0.09789568
+alloy_holdout,1,CNN + attention,6016_DAA_35min@185°C,AA6016,130–200,0.09547555
+alloy_holdout,1,CNN + attention,6016_DAA_6h@200°C,AA6016,130–200,0.09482103
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,130–200,0.101402365
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,130–200,0.100008935
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,130–200,0.0890564
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,130–200,0.10324151
+alloy_holdout,1,CNN + attention,6016_NA_1d,AA6016,130–200,0.083862446
+alloy_holdout,1,CNN + attention,6016_NA_1h,AA6016,130–200,0.0871829
+alloy_holdout,1,CNN + attention,6016_NA_23d,AA6016,130–200,0.08184641
+alloy_holdout,1,CNN + attention,6016_NA_4h,AA6016,130–200,0.08749262
+alloy_holdout,1,CNN + attention,6016_NA_8d,AA6016,130–200,0.07951558
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,130–200,0.108819105
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,130–200,0.09749249
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,130–200,0.09842167
+alloy_holdout,1,CNN + attention,6016_PA_5h@100°C,AA6016,130–200,0.099916436
+alloy_holdout,1,CNN + attention,6016_W,AA6016,130–200,0.08848875
+alloy_holdout,1,CNN + attention,6016_AR,AA6016,200–230,0.09872183
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@180°C,AA6016,200–230,0.096117705
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@200°C,AA6016,200–230,0.100599825
+alloy_holdout,1,CNN + attention,6016_AR+AA_35min@185°C,AA6016,200–230,0.098857366
+alloy_holdout,1,CNN + attention,6016_AR+AA_6h@200°C,AA6016,200–230,0.12513217
+alloy_holdout,1,CNN + attention,6016_DAA_1h@180°C,AA6016,200–230,0.09548229
+alloy_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,200–230,0.09724948
+alloy_holdout,1,CNN + attention,6016_DAA_35min@185°C,AA6016,200–230,0.09492919
+alloy_holdout,1,CNN + attention,6016_DAA_6h@200°C,AA6016,200–230,0.094425194
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,200–230,0.10577959
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,200–230,0.0986334
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,200–230,0.10830787
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,200–230,0.10266909
+alloy_holdout,1,CNN + attention,6016_NA_1d,AA6016,200–230,0.08269772
+alloy_holdout,1,CNN + attention,6016_NA_1h,AA6016,200–230,0.09081307
+alloy_holdout,1,CNN + attention,6016_NA_23d,AA6016,200–230,0.08208322
+alloy_holdout,1,CNN + attention,6016_NA_4h,AA6016,200–230,0.08618993
+alloy_holdout,1,CNN + attention,6016_NA_8d,AA6016,200–230,0.079035796
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,200–230,0.108643115
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,200–230,0.09786474
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,200–230,0.09767187
+alloy_holdout,1,CNN + attention,6016_PA_5h@100°C,AA6016,200–230,0.11134759
+alloy_holdout,1,CNN + attention,6016_W,AA6016,200–230,0.12950717
+alloy_holdout,1,CNN + attention,6016_AR,AA6016,230–270,0.18399477
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@180°C,AA6016,230–270,0.14587942
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@200°C,AA6016,230–270,0.12197419
+alloy_holdout,1,CNN + attention,6016_AR+AA_35min@185°C,AA6016,230–270,0.15768665
+alloy_holdout,1,CNN + attention,6016_AR+AA_6h@200°C,AA6016,230–270,0.123548806
+alloy_holdout,1,CNN + attention,6016_DAA_1h@180°C,AA6016,230–270,0.09942156
+alloy_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,230–270,0.10229059
+alloy_holdout,1,CNN + attention,6016_DAA_35min@185°C,AA6016,230–270,0.10140102
+alloy_holdout,1,CNN + attention,6016_DAA_6h@200°C,AA6016,230–270,0.10584707
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,230–270,0.12484912
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,230–270,0.09852297
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,230–270,0.23163359
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,230–270,0.10613543
+alloy_holdout,1,CNN + attention,6016_NA_1d,AA6016,230–270,0.25209662
+alloy_holdout,1,CNN + attention,6016_NA_1h,AA6016,230–270,0.28540143
+alloy_holdout,1,CNN + attention,6016_NA_23d,AA6016,230–270,0.25222287
+alloy_holdout,1,CNN + attention,6016_NA_4h,AA6016,230–270,0.27080616
+alloy_holdout,1,CNN + attention,6016_NA_8d,AA6016,230–270,0.23803222
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,230–270,0.108734526
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,230–270,0.106782354
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,230–270,0.11185518
+alloy_holdout,1,CNN + attention,6016_PA_5h@100°C,AA6016,230–270,0.15227418
+alloy_holdout,1,CNN + attention,6016_W,AA6016,230–270,0.28634587
+alloy_holdout,1,CNN + attention,6016_AR,AA6016,270–330,0.28137532
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@180°C,AA6016,270–330,0.29899976
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@200°C,AA6016,270–330,0.28999817
+alloy_holdout,1,CNN + attention,6016_AR+AA_35min@185°C,AA6016,270–330,0.29480508
+alloy_holdout,1,CNN + attention,6016_AR+AA_6h@200°C,AA6016,270–330,0.14730416
+alloy_holdout,1,CNN + attention,6016_DAA_1h@180°C,AA6016,270–330,0.27708176
+alloy_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,270–330,0.2506108
+alloy_holdout,1,CNN + attention,6016_DAA_35min@185°C,AA6016,270–330,0.27730873
+alloy_holdout,1,CNN + attention,6016_DAA_6h@200°C,AA6016,270–330,0.26690564
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,270–330,0.21860528
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,270–330,0.22016339
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,270–330,0.18485142
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,270–330,0.2610979
+alloy_holdout,1,CNN + attention,6016_NA_1d,AA6016,270–330,0.22548865
+alloy_holdout,1,CNN + attention,6016_NA_1h,AA6016,270–330,0.20034795
+alloy_holdout,1,CNN + attention,6016_NA_23d,AA6016,270–330,0.24025111
+alloy_holdout,1,CNN + attention,6016_NA_4h,AA6016,270–330,0.21714179
+alloy_holdout,1,CNN + attention,6016_NA_8d,AA6016,270–330,0.23492236
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,270–330,0.2409749
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,270–330,0.22824256
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,270–330,0.25162092
+alloy_holdout,1,CNN + attention,6016_PA_5h@100°C,AA6016,270–330,0.21716999
+alloy_holdout,1,CNN + attention,6016_W,AA6016,270–330,0.16012122
+alloy_holdout,1,CNN + attention,6016_AR,AA6016,330–400,0.14515378
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@180°C,AA6016,330–400,0.1448738
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@200°C,AA6016,330–400,0.14865924
+alloy_holdout,1,CNN + attention,6016_AR+AA_35min@185°C,AA6016,330–400,0.14034848
+alloy_holdout,1,CNN + attention,6016_AR+AA_6h@200°C,AA6016,330–400,0.16032489
+alloy_holdout,1,CNN + attention,6016_DAA_1h@180°C,AA6016,330–400,0.17688513
+alloy_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,330–400,0.2009422
+alloy_holdout,1,CNN + attention,6016_DAA_35min@185°C,AA6016,330–400,0.18307853
+alloy_holdout,1,CNN + attention,6016_DAA_6h@200°C,AA6016,330–400,0.20987149
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,330–400,0.18481006
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,330–400,0.23476975
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,330–400,0.17230998
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,330–400,0.17955697
+alloy_holdout,1,CNN + attention,6016_NA_1d,AA6016,330–400,0.15504546
+alloy_holdout,1,CNN + attention,6016_NA_1h,AA6016,330–400,0.12183643
+alloy_holdout,1,CNN + attention,6016_NA_23d,AA6016,330–400,0.14926785
+alloy_holdout,1,CNN + attention,6016_NA_4h,AA6016,330–400,0.12619473
+alloy_holdout,1,CNN + attention,6016_NA_8d,AA6016,330–400,0.18351066
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,330–400,0.13161868
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,330–400,0.22577429
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,330–400,0.18967815
+alloy_holdout,1,CNN + attention,6016_PA_5h@100°C,AA6016,330–400,0.16205136
+alloy_holdout,1,CNN + attention,6016_W,AA6016,330–400,0.11157373
+alloy_holdout,1,CNN + attention,6016_AR,AA6016,400–580,0.112564504
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@180°C,AA6016,400–580,0.122897156
+alloy_holdout,1,CNN + attention,6016_AR+AA_1h@200°C,AA6016,400–580,0.13725382
+alloy_holdout,1,CNN + attention,6016_AR+AA_35min@185°C,AA6016,400–580,0.120092295
+alloy_holdout,1,CNN + attention,6016_AR+AA_6h@200°C,AA6016,400–580,0.19273882
+alloy_holdout,1,CNN + attention,6016_DAA_1h@180°C,AA6016,400–580,0.15735374
+alloy_holdout,1,CNN + attention,6016_DAA_1h@200°C,AA6016,400–580,0.15413864
+alloy_holdout,1,CNN + attention,6016_DAA_35min@185°C,AA6016,400–580,0.1529349
+alloy_holdout,1,CNN + attention,6016_DAA_6h@200°C,AA6016,400–580,0.13371442
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@180°C,AA6016,400–580,0.16184653
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_1h@200°C,AA6016,400–580,0.14740771
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_35min@185°C,AA6016,400–580,0.12527996
+alloy_holdout,1,CNN + attention,6016_NA+AA_8d_6h@200°C,AA6016,400–580,0.14373142
+alloy_holdout,1,CNN + attention,6016_NA_1d,AA6016,400–580,0.113491274
+alloy_holdout,1,CNN + attention,6016_NA_1h,AA6016,400–580,0.12379551
+alloy_holdout,1,CNN + attention,6016_NA_23d,AA6016,400–580,0.1106851
+alloy_holdout,1,CNN + attention,6016_NA_4h,AA6016,400–580,0.119738154
+alloy_holdout,1,CNN + attention,6016_NA_8d,AA6016,400–580,0.103823386
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,400–580,0.19129814
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,400–580,0.14838701
+alloy_holdout,1,CNN + attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,400–580,0.15403096
+alloy_holdout,1,CNN + attention,6016_PA_5h@100°C,AA6016,400–580,0.15739737
+alloy_holdout,1,CNN + attention,6016_W,AA6016,400–580,0.1355092
+alloy_holdout,1,CNN + phase attention,6016_AR,AA6016,50–130,0.077044375
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,50–130,0.081005566
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,50–130,0.085614555
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,50–130,0.07944449
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,50–130,0.099844694
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@180°C,AA6016,50–130,0.08788548
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,50–130,0.08649088
+alloy_holdout,1,CNN + phase attention,6016_DAA_35min@185°C,AA6016,50–130,0.08570369
+alloy_holdout,1,CNN + phase attention,6016_DAA_6h@200°C,AA6016,50–130,0.083786614
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,50–130,0.09021187
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,50–130,0.08836796
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,50–130,0.0779098
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,50–130,0.0901666
+alloy_holdout,1,CNN + phase attention,6016_NA_1d,AA6016,50–130,0.076416425
+alloy_holdout,1,CNN + phase attention,6016_NA_1h,AA6016,50–130,0.077086285
+alloy_holdout,1,CNN + phase attention,6016_NA_23d,AA6016,50–130,0.0738272
+alloy_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,50–130,0.08002428
+alloy_holdout,1,CNN + phase attention,6016_NA_8d,AA6016,50–130,0.0721095
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,50–130,0.09436979
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,50–130,0.08477894
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,50–130,0.08554998
+alloy_holdout,1,CNN + phase attention,6016_PA_5h@100°C,AA6016,50–130,0.08731964
+alloy_holdout,1,CNN + phase attention,6016_W,AA6016,50–130,0.07620276
+alloy_holdout,1,CNN + phase attention,6016_AR,AA6016,130–200,0.078780554
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,130–200,0.081913956
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,130–200,0.08561147
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,130–200,0.08035861
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,130–200,0.09901688
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@180°C,AA6016,130–200,0.08770848
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,130–200,0.0868757
+alloy_holdout,1,CNN + phase attention,6016_DAA_35min@185°C,AA6016,130–200,0.085669875
+alloy_holdout,1,CNN + phase attention,6016_DAA_6h@200°C,AA6016,130–200,0.08381469
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,130–200,0.09026566
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,130–200,0.087840796
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,130–200,0.07796892
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,130–200,0.089783765
+alloy_holdout,1,CNN + phase attention,6016_NA_1d,AA6016,130–200,0.07651075
+alloy_holdout,1,CNN + phase attention,6016_NA_1h,AA6016,130–200,0.08280218
+alloy_holdout,1,CNN + phase attention,6016_NA_23d,AA6016,130–200,0.078471206
+alloy_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,130–200,0.07993129
+alloy_holdout,1,CNN + phase attention,6016_NA_8d,AA6016,130–200,0.07275589
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,130–200,0.09679082
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,130–200,0.085815005
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,130–200,0.086179025
+alloy_holdout,1,CNN + phase attention,6016_PA_5h@100°C,AA6016,130–200,0.08692499
+alloy_holdout,1,CNN + phase attention,6016_W,AA6016,130–200,0.08249296
+alloy_holdout,1,CNN + phase attention,6016_AR,AA6016,200–230,0.08559975
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,200–230,0.08130046
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,200–230,0.08557448
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,200–230,0.08359221
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,200–230,0.100812756
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@180°C,AA6016,200–230,0.09222411
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,200–230,0.08951185
+alloy_holdout,1,CNN + phase attention,6016_DAA_35min@185°C,AA6016,200–230,0.0855172
+alloy_holdout,1,CNN + phase attention,6016_DAA_6h@200°C,AA6016,200–230,0.08429935
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,200–230,0.09617107
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,200–230,0.0899365
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,200–230,0.09122181
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,200–230,0.09046701
+alloy_holdout,1,CNN + phase attention,6016_NA_1d,AA6016,200–230,0.07632034
+alloy_holdout,1,CNN + phase attention,6016_NA_1h,AA6016,200–230,0.08478591
+alloy_holdout,1,CNN + phase attention,6016_NA_23d,AA6016,200–230,0.0776762
+alloy_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,200–230,0.07987314
+alloy_holdout,1,CNN + phase attention,6016_NA_8d,AA6016,200–230,0.07278373
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,200–230,0.10908824
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,200–230,0.08613857
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,200–230,0.085214764
+alloy_holdout,1,CNN + phase attention,6016_PA_5h@100°C,AA6016,200–230,0.0969125
+alloy_holdout,1,CNN + phase attention,6016_W,AA6016,200–230,0.105986066
+alloy_holdout,1,CNN + phase attention,6016_AR,AA6016,230–270,0.2909102
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,230–270,0.2309076
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,230–270,0.20408201
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,230–270,0.2580454
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,230–270,0.2054383
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@180°C,AA6016,230–270,0.18488188
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,230–270,0.18920393
+alloy_holdout,1,CNN + phase attention,6016_DAA_35min@185°C,AA6016,230–270,0.18303764
+alloy_holdout,1,CNN + phase attention,6016_DAA_6h@200°C,AA6016,230–270,0.19110419
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,230–270,0.20501758
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,230–270,0.18172322
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,230–270,0.3116061
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,230–270,0.19211869
+alloy_holdout,1,CNN + phase attention,6016_NA_1d,AA6016,230–270,0.34769997
+alloy_holdout,1,CNN + phase attention,6016_NA_1h,AA6016,230–270,0.39328074
+alloy_holdout,1,CNN + phase attention,6016_NA_23d,AA6016,230–270,0.33888504
+alloy_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,230–270,0.3587246
+alloy_holdout,1,CNN + phase attention,6016_NA_8d,AA6016,230–270,0.33811593
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,230–270,0.19722503
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,230–270,0.18881224
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,230–270,0.19448984
+alloy_holdout,1,CNN + phase attention,6016_PA_5h@100°C,AA6016,230–270,0.23318289
+alloy_holdout,1,CNN + phase attention,6016_W,AA6016,230–270,0.41874614
+alloy_holdout,1,CNN + phase attention,6016_AR,AA6016,270–330,0.21890683
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,270–330,0.23922844
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,270–330,0.22683644
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,270–330,0.2317443
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,270–330,0.10833003
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@180°C,AA6016,270–330,0.20625341
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,270–330,0.1949038
+alloy_holdout,1,CNN + phase attention,6016_DAA_35min@185°C,AA6016,270–330,0.21904774
+alloy_holdout,1,CNN + phase attention,6016_DAA_6h@200°C,AA6016,270–330,0.21896379
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,270–330,0.150127
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,270–330,0.16691343
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,270–330,0.15509859
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,270–330,0.18682845
+alloy_holdout,1,CNN + phase attention,6016_NA_1d,AA6016,270–330,0.16385807
+alloy_holdout,1,CNN + phase attention,6016_NA_1h,AA6016,270–330,0.14074665
+alloy_holdout,1,CNN + phase attention,6016_NA_23d,AA6016,270–330,0.1747359
+alloy_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,270–330,0.1514083
+alloy_holdout,1,CNN + phase attention,6016_NA_8d,AA6016,270–330,0.18019654
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,270–330,0.14749688
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,270–330,0.1973329
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,270–330,0.21184032
+alloy_holdout,1,CNN + phase attention,6016_PA_5h@100°C,AA6016,270–330,0.17118795
+alloy_holdout,1,CNN + phase attention,6016_W,AA6016,270–330,0.10110649
+alloy_holdout,1,CNN + phase attention,6016_AR,AA6016,330–400,0.13064493
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,330–400,0.14871801
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,330–400,0.16265693
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,330–400,0.13545461
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,330–400,0.18641151
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@180°C,AA6016,330–400,0.14556687
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,330–400,0.16366339
+alloy_holdout,1,CNN + phase attention,6016_DAA_35min@185°C,AA6016,330–400,0.15459944
+alloy_holdout,1,CNN + phase attention,6016_DAA_6h@200°C,AA6016,330–400,0.17886989
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,330–400,0.16464637
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,330–400,0.21077947
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,330–400,0.13841191
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,330–400,0.17602749
+alloy_holdout,1,CNN + phase attention,6016_NA_1d,AA6016,330–400,0.12824975
+alloy_holdout,1,CNN + phase attention,6016_NA_1h,AA6016,330–400,0.0941354
+alloy_holdout,1,CNN + phase attention,6016_NA_23d,AA6016,330–400,0.1314813
+alloy_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,330–400,0.10619718
+alloy_holdout,1,CNN + phase attention,6016_NA_8d,AA6016,330–400,0.1502495
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,330–400,0.12379936
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,330–400,0.18108661
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,330–400,0.15305702
+alloy_holdout,1,CNN + phase attention,6016_PA_5h@100°C,AA6016,330–400,0.12726825
+alloy_holdout,1,CNN + phase attention,6016_W,AA6016,330–400,0.08383039
+alloy_holdout,1,CNN + phase attention,6016_AR,AA6016,400–580,0.11811327
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@180°C,AA6016,400–580,0.13692595
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_1h@200°C,AA6016,400–580,0.14962412
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_35min@185°C,AA6016,400–580,0.13136037
+alloy_holdout,1,CNN + phase attention,6016_AR+AA_6h@200°C,AA6016,400–580,0.2001458
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@180°C,AA6016,400–580,0.19547975
+alloy_holdout,1,CNN + phase attention,6016_DAA_1h@200°C,AA6016,400–580,0.18935044
+alloy_holdout,1,CNN + phase attention,6016_DAA_35min@185°C,AA6016,400–580,0.18642448
+alloy_holdout,1,CNN + phase attention,6016_DAA_6h@200°C,AA6016,400–580,0.15916154
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@180°C,AA6016,400–580,0.20356043
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_1h@200°C,AA6016,400–580,0.17443864
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_35min@185°C,AA6016,400–580,0.1477828
+alloy_holdout,1,CNN + phase attention,6016_NA+AA_8d_6h@200°C,AA6016,400–580,0.17460799
+alloy_holdout,1,CNN + phase attention,6016_NA_1d,AA6016,400–580,0.13094477
+alloy_holdout,1,CNN + phase attention,6016_NA_1h,AA6016,400–580,0.12716283
+alloy_holdout,1,CNN + phase attention,6016_NA_23d,AA6016,400–580,0.12492311
+alloy_holdout,1,CNN + phase attention,6016_NA_4h,AA6016,400–580,0.14384119
+alloy_holdout,1,CNN + phase attention,6016_NA_8d,AA6016,400–580,0.113788955
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@180°C,AA6016,400–580,0.2312299
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_1h@200°C,AA6016,400–580,0.17603569
+alloy_holdout,1,CNN + phase attention,6016_PA+AA_5h@100°C_35min@185°C,AA6016,400–580,0.18366903
+alloy_holdout,1,CNN + phase attention,6016_PA_5h@100°C,AA6016,400–580,0.19720377
+alloy_holdout,1,CNN + phase attention,6016_W,AA6016,400–580,0.13163517
+alloy_holdout,2,CNN + mean,6061_DAA_1h@180°C,AA6061,50–130,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@200°C,AA6061,50–130,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_6h@200°C,AA6061,50–130,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,50–130,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,50–130,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,50–130,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA_22d,AA6061,50–130,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@180°C,AA6061,130–200,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@200°C,AA6061,130–200,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_6h@200°C,AA6061,130–200,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,130–200,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,130–200,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,130–200,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA_22d,AA6061,130–200,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@180°C,AA6061,200–230,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@200°C,AA6061,200–230,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_6h@200°C,AA6061,200–230,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,200–230,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,200–230,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,200–230,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA_22d,AA6061,200–230,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@180°C,AA6061,230–270,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@200°C,AA6061,230–270,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_6h@200°C,AA6061,230–270,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,230–270,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,230–270,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,230–270,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA_22d,AA6061,230–270,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@180°C,AA6061,270–330,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@200°C,AA6061,270–330,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_6h@200°C,AA6061,270–330,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,270–330,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,270–330,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,270–330,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA_22d,AA6061,270–330,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@180°C,AA6061,330–400,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@200°C,AA6061,330–400,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_6h@200°C,AA6061,330–400,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,330–400,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,330–400,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,330–400,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA_22d,AA6061,330–400,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@180°C,AA6061,400–580,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_1h@200°C,AA6061,400–580,0.14285715
+alloy_holdout,2,CNN + mean,6061_DAA_6h@200°C,AA6061,400–580,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@180°C,AA6061,400–580,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_1h@200°C,AA6061,400–580,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA+AA_22d_6h@200°C,AA6061,400–580,0.14285715
+alloy_holdout,2,CNN + mean,6061_NA_22d,AA6061,400–580,0.14285715
+alloy_holdout,2,CNN + attention,6061_DAA_1h@180°C,AA6061,50–130,0.11012662
+alloy_holdout,2,CNN + attention,6061_DAA_1h@200°C,AA6061,50–130,0.116535306
+alloy_holdout,2,CNN + attention,6061_DAA_6h@200°C,AA6061,50–130,0.12790172
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,50–130,0.09716108
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,50–130,0.12157658
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,50–130,0.13528948
+alloy_holdout,2,CNN + attention,6061_NA_22d,AA6061,50–130,0.0741887
+alloy_holdout,2,CNN + attention,6061_DAA_1h@180°C,AA6061,130–200,0.10599542
+alloy_holdout,2,CNN + attention,6061_DAA_1h@200°C,AA6061,130–200,0.111556254
+alloy_holdout,2,CNN + attention,6061_DAA_6h@200°C,AA6061,130–200,0.12315223
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,130–200,0.094706625
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,130–200,0.11671495
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,130–200,0.12874259
+alloy_holdout,2,CNN + attention,6061_NA_22d,AA6061,130–200,0.06893278
+alloy_holdout,2,CNN + attention,6061_DAA_1h@180°C,AA6061,200–230,0.10275713
+alloy_holdout,2,CNN + attention,6061_DAA_1h@200°C,AA6061,200–230,0.11018499
+alloy_holdout,2,CNN + attention,6061_DAA_6h@200°C,AA6061,200–230,0.12278435
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,200–230,0.1173219
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,200–230,0.11541387
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,200–230,0.1269551
+alloy_holdout,2,CNN + attention,6061_NA_22d,AA6061,200–230,0.080280654
+alloy_holdout,2,CNN + attention,6061_DAA_1h@180°C,AA6061,230–270,0.10922253
+alloy_holdout,2,CNN + attention,6061_DAA_1h@200°C,AA6061,230–270,0.11285011
+alloy_holdout,2,CNN + attention,6061_DAA_6h@200°C,AA6061,230–270,0.12514274
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,230–270,0.24560978
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,230–270,0.11496899
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,230–270,0.12548862
+alloy_holdout,2,CNN + attention,6061_NA_22d,AA6061,230–270,0.30424306
+alloy_holdout,2,CNN + attention,6061_DAA_1h@180°C,AA6061,270–330,0.29511142
+alloy_holdout,2,CNN + attention,6061_DAA_1h@200°C,AA6061,270–330,0.2594557
+alloy_holdout,2,CNN + attention,6061_DAA_6h@200°C,AA6061,270–330,0.18207438
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,270–330,0.20297448
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,270–330,0.21118112
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,270–330,0.14973207
+alloy_holdout,2,CNN + attention,6061_NA_22d,AA6061,270–330,0.28124374
+alloy_holdout,2,CNN + attention,6061_DAA_1h@180°C,AA6061,330–400,0.09829068
+alloy_holdout,2,CNN + attention,6061_DAA_1h@200°C,AA6061,330–400,0.10287861
+alloy_holdout,2,CNN + attention,6061_DAA_6h@200°C,AA6061,330–400,0.11713316
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,330–400,0.08396403
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,330–400,0.112905204
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,330–400,0.11894601
+alloy_holdout,2,CNN + attention,6061_NA_22d,AA6061,330–400,0.06413327
+alloy_holdout,2,CNN + attention,6061_DAA_1h@180°C,AA6061,400–580,0.1784962
+alloy_holdout,2,CNN + attention,6061_DAA_1h@200°C,AA6061,400–580,0.18653901
+alloy_holdout,2,CNN + attention,6061_DAA_6h@200°C,AA6061,400–580,0.20181143
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@180°C,AA6061,400–580,0.15826213
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_1h@200°C,AA6061,400–580,0.20723927
+alloy_holdout,2,CNN + attention,6061_NA+AA_22d_6h@200°C,AA6061,400–580,0.21484609
+alloy_holdout,2,CNN + attention,6061_NA_22d,AA6061,400–580,0.12697779
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@180°C,AA6061,50–130,0.105425
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@200°C,AA6061,50–130,0.11008977
+alloy_holdout,2,CNN + phase attention,6061_DAA_6h@200°C,AA6061,50–130,0.11841764
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,50–130,0.089449055
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,50–130,0.11650401
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,50–130,0.125392
+alloy_holdout,2,CNN + phase attention,6061_NA_22d,AA6061,50–130,0.07364565
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@180°C,AA6061,130–200,0.10044768
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@200°C,AA6061,130–200,0.10421026
+alloy_holdout,2,CNN + phase attention,6061_DAA_6h@200°C,AA6061,130–200,0.11276535
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,130–200,0.086090945
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,130–200,0.11028192
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,130–200,0.11753186
+alloy_holdout,2,CNN + phase attention,6061_NA_22d,AA6061,130–200,0.06706946
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@180°C,AA6061,200–230,0.09764058
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@200°C,AA6061,200–230,0.100004055
+alloy_holdout,2,CNN + phase attention,6061_DAA_6h@200°C,AA6061,200–230,0.111133516
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,200–230,0.12641487
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,200–230,0.10920433
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,200–230,0.11277956
+alloy_holdout,2,CNN + phase attention,6061_NA_22d,AA6061,200–230,0.09661671
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@180°C,AA6061,230–270,0.23811893
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@200°C,AA6061,230–270,0.23792093
+alloy_holdout,2,CNN + phase attention,6061_DAA_6h@200°C,AA6061,230–270,0.2547058
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,230–270,0.32417566
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,230–270,0.23503439
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,230–270,0.2462498
+alloy_holdout,2,CNN + phase attention,6061_NA_22d,AA6061,230–270,0.38953972
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@180°C,AA6061,270–330,0.23550826
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@200°C,AA6061,270–330,0.21702652
+alloy_holdout,2,CNN + phase attention,6061_DAA_6h@200°C,AA6061,270–330,0.15278038
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,270–330,0.1824537
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,270–330,0.17767991
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,270–330,0.14070064
+alloy_holdout,2,CNN + phase attention,6061_NA_22d,AA6061,270–330,0.20976953
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@180°C,AA6061,330–400,0.0904535
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@200°C,AA6061,330–400,0.093127154
+alloy_holdout,2,CNN + phase attention,6061_DAA_6h@200°C,AA6061,330–400,0.10389287
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,330–400,0.07413208
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,330–400,0.10357487
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,330–400,0.10347507
+alloy_holdout,2,CNN + phase attention,6061_NA_22d,AA6061,330–400,0.06163284
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@180°C,AA6061,400–580,0.13240604
+alloy_holdout,2,CNN + phase attention,6061_DAA_1h@200°C,AA6061,400–580,0.1376213
+alloy_holdout,2,CNN + phase attention,6061_DAA_6h@200°C,AA6061,400–580,0.14630441
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@180°C,AA6061,400–580,0.1172837
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_1h@200°C,AA6061,400–580,0.14772056
+alloy_holdout,2,CNN + phase attention,6061_NA+AA_22d_6h@200°C,AA6061,400–580,0.1538711
+alloy_holdout,2,CNN + phase attention,6061_NA_22d,AA6061,400–580,0.101726115
+alloy_holdout,3,CNN + mean,6063_DAA_1h@180°C,AA6063,50–130,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@200°C,AA6063,50–130,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_6h@200°C,AA6063,50–130,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,50–130,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,50–130,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,50–130,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA_22d,AA6063,50–130,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@180°C,AA6063,130–200,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@200°C,AA6063,130–200,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_6h@200°C,AA6063,130–200,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,130–200,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,130–200,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,130–200,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA_22d,AA6063,130–200,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@180°C,AA6063,200–230,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@200°C,AA6063,200–230,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_6h@200°C,AA6063,200–230,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,200–230,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,200–230,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,200–230,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA_22d,AA6063,200–230,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@180°C,AA6063,230–270,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@200°C,AA6063,230–270,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_6h@200°C,AA6063,230–270,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,230–270,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,230–270,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,230–270,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA_22d,AA6063,230–270,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@180°C,AA6063,270–330,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@200°C,AA6063,270–330,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_6h@200°C,AA6063,270–330,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,270–330,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,270–330,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,270–330,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA_22d,AA6063,270–330,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@180°C,AA6063,330–400,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@200°C,AA6063,330–400,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_6h@200°C,AA6063,330–400,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,330–400,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,330–400,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,330–400,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA_22d,AA6063,330–400,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@180°C,AA6063,400–580,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_1h@200°C,AA6063,400–580,0.14285715
+alloy_holdout,3,CNN + mean,6063_DAA_6h@200°C,AA6063,400–580,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@180°C,AA6063,400–580,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_1h@200°C,AA6063,400–580,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA+AA_22d_6h@200°C,AA6063,400–580,0.14285715
+alloy_holdout,3,CNN + mean,6063_NA_22d,AA6063,400–580,0.14285715
+alloy_holdout,3,CNN + attention,6063_DAA_1h@180°C,AA6063,50–130,0.10856268
+alloy_holdout,3,CNN + attention,6063_DAA_1h@200°C,AA6063,50–130,0.12711646
+alloy_holdout,3,CNN + attention,6063_DAA_6h@200°C,AA6063,50–130,0.13643073
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,50–130,0.109227665
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,50–130,0.115200914
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,50–130,0.13635646
+alloy_holdout,3,CNN + attention,6063_NA_22d,AA6063,50–130,0.095636405
+alloy_holdout,3,CNN + attention,6063_DAA_1h@180°C,AA6063,130–200,0.102187335
+alloy_holdout,3,CNN + attention,6063_DAA_1h@200°C,AA6063,130–200,0.11932245
+alloy_holdout,3,CNN + attention,6063_DAA_6h@200°C,AA6063,130–200,0.12854366
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,130–200,0.106170356
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,130–200,0.109034516
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,130–200,0.1289716
+alloy_holdout,3,CNN + attention,6063_NA_22d,AA6063,130–200,0.09828731
+alloy_holdout,3,CNN + attention,6063_DAA_1h@180°C,AA6063,200–230,0.099669136
+alloy_holdout,3,CNN + attention,6063_DAA_1h@200°C,AA6063,200–230,0.11911578
+alloy_holdout,3,CNN + attention,6063_DAA_6h@200°C,AA6063,200–230,0.14454259
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,200–230,0.10659792
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,200–230,0.109858684
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,200–230,0.13602625
+alloy_holdout,3,CNN + attention,6063_NA_22d,AA6063,200–230,0.10109683
+alloy_holdout,3,CNN + attention,6063_DAA_1h@180°C,AA6063,230–270,0.11122466
+alloy_holdout,3,CNN + attention,6063_DAA_1h@200°C,AA6063,230–270,0.11634817
+alloy_holdout,3,CNN + attention,6063_DAA_6h@200°C,AA6063,230–270,0.14050974
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,230–270,0.10430763
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,230–270,0.11515975
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,230–270,0.14151795
+alloy_holdout,3,CNN + attention,6063_NA_22d,AA6063,230–270,0.09097693
+alloy_holdout,3,CNN + attention,6063_DAA_1h@180°C,AA6063,270–330,0.3370122
+alloy_holdout,3,CNN + attention,6063_DAA_1h@200°C,AA6063,270–330,0.23138858
+alloy_holdout,3,CNN + attention,6063_DAA_6h@200°C,AA6063,270–330,0.15241079
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,270–330,0.32700005
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,270–330,0.30048227
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,270–330,0.14562649
+alloy_holdout,3,CNN + attention,6063_NA_22d,AA6063,270–330,0.41742072
+alloy_holdout,3,CNN + attention,6063_DAA_1h@180°C,AA6063,330–400,0.110082865
+alloy_holdout,3,CNN + attention,6063_DAA_1h@200°C,AA6063,330–400,0.13072036
+alloy_holdout,3,CNN + attention,6063_DAA_6h@200°C,AA6063,330–400,0.13387302
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,330–400,0.11161261
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,330–400,0.11758878
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,330–400,0.13342634
+alloy_holdout,3,CNN + attention,6063_NA_22d,AA6063,330–400,0.09800319
+alloy_holdout,3,CNN + attention,6063_DAA_1h@180°C,AA6063,400–580,0.13126111
+alloy_holdout,3,CNN + attention,6063_DAA_1h@200°C,AA6063,400–580,0.15598819
+alloy_holdout,3,CNN + attention,6063_DAA_6h@200°C,AA6063,400–580,0.16368955
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@180°C,AA6063,400–580,0.13508381
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_1h@200°C,AA6063,400–580,0.13267504
+alloy_holdout,3,CNN + attention,6063_NA+AA_22d_6h@200°C,AA6063,400–580,0.17807488
+alloy_holdout,3,CNN + attention,6063_NA_22d,AA6063,400–580,0.098578624
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@180°C,AA6063,50–130,0.11075163
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@200°C,AA6063,50–130,0.12338787
+alloy_holdout,3,CNN + phase attention,6063_DAA_6h@200°C,AA6063,50–130,0.12025557
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,50–130,0.09994876
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,50–130,0.11772319
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,50–130,0.121225186
+alloy_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,50–130,0.08923474
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@180°C,AA6063,130–200,0.09955116
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@200°C,AA6063,130–200,0.11070024
+alloy_holdout,3,CNN + phase attention,6063_DAA_6h@200°C,AA6063,130–200,0.107965715
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,130–200,0.09297791
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,130–200,0.105693184
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,130–200,0.10905918
+alloy_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,130–200,0.09209601
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@180°C,AA6063,200–230,0.092631124
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@200°C,AA6063,200–230,0.10801039
+alloy_holdout,3,CNN + phase attention,6063_DAA_6h@200°C,AA6063,200–230,0.117457785
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,200–230,0.09771183
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,200–230,0.105019905
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,200–230,0.11253325
+alloy_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,200–230,0.104441755
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@180°C,AA6063,230–270,0.21092671
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@200°C,AA6063,230–270,0.21993296
+alloy_holdout,3,CNN + phase attention,6063_DAA_6h@200°C,AA6063,230–270,0.2609044
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,230–270,0.18323451
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,230–270,0.22176628
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,230–270,0.2584128
+alloy_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,230–270,0.15501893
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@180°C,AA6063,270–330,0.22804953
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@200°C,AA6063,270–330,0.15995105
+alloy_holdout,3,CNN + phase attention,6063_DAA_6h@200°C,AA6063,270–330,0.13111083
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,270–330,0.28308722
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,270–330,0.19276984
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,270–330,0.12846397
+alloy_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,270–330,0.35290575
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@180°C,AA6063,330–400,0.1075356
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@200°C,AA6063,330–400,0.11940167
+alloy_holdout,3,CNN + phase attention,6063_DAA_6h@200°C,AA6063,330–400,0.11463953
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,330–400,0.10242611
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,330–400,0.11352569
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,330–400,0.113131255
+alloy_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,330–400,0.09252659
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@180°C,AA6063,400–580,0.15055422
+alloy_holdout,3,CNN + phase attention,6063_DAA_1h@200°C,AA6063,400–580,0.15861581
+alloy_holdout,3,CNN + phase attention,6063_DAA_6h@200°C,AA6063,400–580,0.14766614
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@180°C,AA6063,400–580,0.14061366
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_1h@200°C,AA6063,400–580,0.14350194
+alloy_holdout,3,CNN + phase attention,6063_NA+AA_22d_6h@200°C,AA6063,400–580,0.15717436
+alloy_holdout,3,CNN + phase attention,6063_NA_22d,AA6063,400–580,0.11377629
+alloy_holdout,4,CNN + mean,6082_DAA_12h@190°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@180°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@190°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_24h@190°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_2h@180°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@180°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@190°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_4h@180°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@180°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_W,AA6082,50–130,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_12h@190°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@180°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@190°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_24h@190°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_2h@180°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@180°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@190°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_4h@180°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@180°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_W,AA6082,130–200,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_12h@190°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@180°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@190°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_24h@190°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_2h@180°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@180°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@190°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_4h@180°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@180°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_W,AA6082,200–230,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_12h@190°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@180°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@190°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_24h@190°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_2h@180°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@180°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@190°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_4h@180°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@180°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_W,AA6082,230–270,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_12h@190°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@180°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@190°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_24h@190°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_2h@180°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@180°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@190°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_4h@180°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@180°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_W,AA6082,270–330,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_12h@190°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@180°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@190°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_24h@190°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_2h@180°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@180°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@190°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_4h@180°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@180°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_W,AA6082,330–400,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_12h@190°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@180°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_1h@190°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_24h@190°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_2h@180°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@180°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_3h@190°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_48h@190°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_4h@180°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@180°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_6h@190°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_DAA_9h@190°C,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + mean,6082_W,AA6082,400–580,0.14285715
+alloy_holdout,4,CNN + attention,6082_DAA_12h@190°C,AA6082,50–130,0.11924943
+alloy_holdout,4,CNN + attention,6082_DAA_1h@180°C,AA6082,50–130,0.11055687
+alloy_holdout,4,CNN + attention,6082_DAA_1h@190°C,AA6082,50–130,0.11160294
+alloy_holdout,4,CNN + attention,6082_DAA_24h@190°C,AA6082,50–130,0.12281483
+alloy_holdout,4,CNN + attention,6082_DAA_2h@180°C,AA6082,50–130,0.11083517
+alloy_holdout,4,CNN + attention,6082_DAA_3h@180°C,AA6082,50–130,0.11251364
+alloy_holdout,4,CNN + attention,6082_DAA_3h@190°C,AA6082,50–130,0.11442238
+alloy_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,50–130,0.12360921
+alloy_holdout,4,CNN + attention,6082_DAA_4h@180°C,AA6082,50–130,0.113932066
+alloy_holdout,4,CNN + attention,6082_DAA_6h@180°C,AA6082,50–130,0.11297249
+alloy_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,50–130,0.11611289
+alloy_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,50–130,0.1195066
+alloy_holdout,4,CNN + attention,6082_W,AA6082,50–130,0.097268224
+alloy_holdout,4,CNN + attention,6082_DAA_12h@190°C,AA6082,130–200,0.11877195
+alloy_holdout,4,CNN + attention,6082_DAA_1h@180°C,AA6082,130–200,0.11010126
+alloy_holdout,4,CNN + attention,6082_DAA_1h@190°C,AA6082,130–200,0.11128149
+alloy_holdout,4,CNN + attention,6082_DAA_24h@190°C,AA6082,130–200,0.12177497
+alloy_holdout,4,CNN + attention,6082_DAA_2h@180°C,AA6082,130–200,0.110996135
+alloy_holdout,4,CNN + attention,6082_DAA_3h@180°C,AA6082,130–200,0.11219185
+alloy_holdout,4,CNN + attention,6082_DAA_3h@190°C,AA6082,130–200,0.113561034
+alloy_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,130–200,0.12250676
+alloy_holdout,4,CNN + attention,6082_DAA_4h@180°C,AA6082,130–200,0.11365747
+alloy_holdout,4,CNN + attention,6082_DAA_6h@180°C,AA6082,130–200,0.11293313
+alloy_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,130–200,0.11546328
+alloy_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,130–200,0.118756026
+alloy_holdout,4,CNN + attention,6082_W,AA6082,130–200,0.09249332
+alloy_holdout,4,CNN + attention,6082_DAA_12h@190°C,AA6082,200–230,0.12874556
+alloy_holdout,4,CNN + attention,6082_DAA_1h@180°C,AA6082,200–230,0.11032506
+alloy_holdout,4,CNN + attention,6082_DAA_1h@190°C,AA6082,200–230,0.113176875
+alloy_holdout,4,CNN + attention,6082_DAA_24h@190°C,AA6082,200–230,0.1247161
+alloy_holdout,4,CNN + attention,6082_DAA_2h@180°C,AA6082,200–230,0.11180878
+alloy_holdout,4,CNN + attention,6082_DAA_3h@180°C,AA6082,200–230,0.114180475
+alloy_holdout,4,CNN + attention,6082_DAA_3h@190°C,AA6082,200–230,0.11816546
+alloy_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,200–230,0.12312153
+alloy_holdout,4,CNN + attention,6082_DAA_4h@180°C,AA6082,200–230,0.11627883
+alloy_holdout,4,CNN + attention,6082_DAA_6h@180°C,AA6082,200–230,0.11555388
+alloy_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,200–230,0.11984685
+alloy_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,200–230,0.12291426
+alloy_holdout,4,CNN + attention,6082_W,AA6082,200–230,0.13611735
+alloy_holdout,4,CNN + attention,6082_DAA_12h@190°C,AA6082,230–270,0.13198632
+alloy_holdout,4,CNN + attention,6082_DAA_1h@180°C,AA6082,230–270,0.116353266
+alloy_holdout,4,CNN + attention,6082_DAA_1h@190°C,AA6082,230–270,0.119257815
+alloy_holdout,4,CNN + attention,6082_DAA_24h@190°C,AA6082,230–270,0.1290614
+alloy_holdout,4,CNN + attention,6082_DAA_2h@180°C,AA6082,230–270,0.119700305
+alloy_holdout,4,CNN + attention,6082_DAA_3h@180°C,AA6082,230–270,0.12568577
+alloy_holdout,4,CNN + attention,6082_DAA_3h@190°C,AA6082,230–270,0.1294456
+alloy_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,230–270,0.12479261
+alloy_holdout,4,CNN + attention,6082_DAA_4h@180°C,AA6082,230–270,0.12968613
+alloy_holdout,4,CNN + attention,6082_DAA_6h@180°C,AA6082,230–270,0.13311537
+alloy_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,230–270,0.13129832
+alloy_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,230–270,0.13303453
+alloy_holdout,4,CNN + attention,6082_W,AA6082,230–270,0.24767826
+alloy_holdout,4,CNN + attention,6082_DAA_12h@190°C,AA6082,270–330,0.14570785
+alloy_holdout,4,CNN + attention,6082_DAA_1h@180°C,AA6082,270–330,0.22892232
+alloy_holdout,4,CNN + attention,6082_DAA_1h@190°C,AA6082,270–330,0.21421303
+alloy_holdout,4,CNN + attention,6082_DAA_24h@190°C,AA6082,270–330,0.12696745
+alloy_holdout,4,CNN + attention,6082_DAA_2h@180°C,AA6082,270–330,0.21732976
+alloy_holdout,4,CNN + attention,6082_DAA_3h@180°C,AA6082,270–330,0.20585851
+alloy_holdout,4,CNN + attention,6082_DAA_3h@190°C,AA6082,270–330,0.19015749
+alloy_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,270–330,0.12286947
+alloy_holdout,4,CNN + attention,6082_DAA_4h@180°C,AA6082,270–330,0.1997398
+alloy_holdout,4,CNN + attention,6082_DAA_6h@180°C,AA6082,270–330,0.19006634
+alloy_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,270–330,0.16842198
+alloy_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,270–330,0.14898875
+alloy_holdout,4,CNN + attention,6082_W,AA6082,270–330,0.1664503
+alloy_holdout,4,CNN + attention,6082_DAA_12h@190°C,AA6082,330–400,0.122315705
+alloy_holdout,4,CNN + attention,6082_DAA_1h@180°C,AA6082,330–400,0.11180224
+alloy_holdout,4,CNN + attention,6082_DAA_1h@190°C,AA6082,330–400,0.11446115
+alloy_holdout,4,CNN + attention,6082_DAA_24h@190°C,AA6082,330–400,0.12486142
+alloy_holdout,4,CNN + attention,6082_DAA_2h@180°C,AA6082,330–400,0.112636656
+alloy_holdout,4,CNN + attention,6082_DAA_3h@180°C,AA6082,330–400,0.113922715
+alloy_holdout,4,CNN + attention,6082_DAA_3h@190°C,AA6082,330–400,0.11933323
+alloy_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,330–400,0.12587036
+alloy_holdout,4,CNN + attention,6082_DAA_4h@180°C,AA6082,330–400,0.11588111
+alloy_holdout,4,CNN + attention,6082_DAA_6h@180°C,AA6082,330–400,0.11397014
+alloy_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,330–400,0.118887804
+alloy_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,330–400,0.12209157
+alloy_holdout,4,CNN + attention,6082_W,AA6082,330–400,0.09354334
+alloy_holdout,4,CNN + attention,6082_DAA_12h@190°C,AA6082,400–580,0.23322314
+alloy_holdout,4,CNN + attention,6082_DAA_1h@180°C,AA6082,400–580,0.21193902
+alloy_holdout,4,CNN + attention,6082_DAA_1h@190°C,AA6082,400–580,0.2160067
+alloy_holdout,4,CNN + attention,6082_DAA_24h@190°C,AA6082,400–580,0.24980384
+alloy_holdout,4,CNN + attention,6082_DAA_2h@180°C,AA6082,400–580,0.21669318
+alloy_holdout,4,CNN + attention,6082_DAA_3h@180°C,AA6082,400–580,0.2156471
+alloy_holdout,4,CNN + attention,6082_DAA_3h@190°C,AA6082,400–580,0.2149148
+alloy_holdout,4,CNN + attention,6082_DAA_48h@190°C,AA6082,400–580,0.25723007
+alloy_holdout,4,CNN + attention,6082_DAA_4h@180°C,AA6082,400–580,0.21082465
+alloy_holdout,4,CNN + attention,6082_DAA_6h@180°C,AA6082,400–580,0.22138862
+alloy_holdout,4,CNN + attention,6082_DAA_6h@190°C,AA6082,400–580,0.22996889
+alloy_holdout,4,CNN + attention,6082_DAA_9h@190°C,AA6082,400–580,0.23470826
+alloy_holdout,4,CNN + attention,6082_W,AA6082,400–580,0.16644919
+alloy_holdout,4,CNN + phase attention,6082_DAA_12h@190°C,AA6082,50–130,0.09301057
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@180°C,AA6082,50–130,0.09538674
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@190°C,AA6082,50–130,0.09355411
+alloy_holdout,4,CNN + phase attention,6082_DAA_24h@190°C,AA6082,50–130,0.09448253
+alloy_holdout,4,CNN + phase attention,6082_DAA_2h@180°C,AA6082,50–130,0.09405306
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@180°C,AA6082,50–130,0.0933398
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@190°C,AA6082,50–130,0.09070778
+alloy_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,50–130,0.097007655
+alloy_holdout,4,CNN + phase attention,6082_DAA_4h@180°C,AA6082,50–130,0.09330692
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@180°C,AA6082,50–130,0.09438289
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,50–130,0.09226188
+alloy_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,50–130,0.093747266
+alloy_holdout,4,CNN + phase attention,6082_W,AA6082,50–130,0.07935212
+alloy_holdout,4,CNN + phase attention,6082_DAA_12h@190°C,AA6082,130–200,0.093548745
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@180°C,AA6082,130–200,0.09587189
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@190°C,AA6082,130–200,0.09375199
+alloy_holdout,4,CNN + phase attention,6082_DAA_24h@190°C,AA6082,130–200,0.095388025
+alloy_holdout,4,CNN + phase attention,6082_DAA_2h@180°C,AA6082,130–200,0.09533917
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@180°C,AA6082,130–200,0.09457043
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@190°C,AA6082,130–200,0.09169695
+alloy_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,130–200,0.097693324
+alloy_holdout,4,CNN + phase attention,6082_DAA_4h@180°C,AA6082,130–200,0.0945208
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@180°C,AA6082,130–200,0.09506907
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,130–200,0.0928516
+alloy_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,130–200,0.09424407
+alloy_holdout,4,CNN + phase attention,6082_W,AA6082,130–200,0.07796227
+alloy_holdout,4,CNN + phase attention,6082_DAA_12h@190°C,AA6082,200–230,0.1053321
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@180°C,AA6082,200–230,0.0978762
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@190°C,AA6082,200–230,0.096874334
+alloy_holdout,4,CNN + phase attention,6082_DAA_24h@190°C,AA6082,200–230,0.10149882
+alloy_holdout,4,CNN + phase attention,6082_DAA_2h@180°C,AA6082,200–230,0.10317459
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@180°C,AA6082,200–230,0.10451907
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@190°C,AA6082,200–230,0.099917196
+alloy_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,200–230,0.0999906
+alloy_holdout,4,CNN + phase attention,6082_DAA_4h@180°C,AA6082,200–230,0.104735374
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@180°C,AA6082,200–230,0.10208555
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,200–230,0.1002369
+alloy_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,200–230,0.10110737
+alloy_holdout,4,CNN + phase attention,6082_W,AA6082,200–230,0.11348676
+alloy_holdout,4,CNN + phase attention,6082_DAA_12h@190°C,AA6082,230–270,0.27399376
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@180°C,AA6082,230–270,0.20132871
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@190°C,AA6082,230–270,0.23163487
+alloy_holdout,4,CNN + phase attention,6082_DAA_24h@190°C,AA6082,230–270,0.26190415
+alloy_holdout,4,CNN + phase attention,6082_DAA_2h@180°C,AA6082,230–270,0.21670322
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@180°C,AA6082,230–270,0.24417095
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@190°C,AA6082,230–270,0.27702332
+alloy_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,230–270,0.23021519
+alloy_holdout,4,CNN + phase attention,6082_DAA_4h@180°C,AA6082,230–270,0.25783458
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@180°C,AA6082,230–270,0.25233993
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,230–270,0.2747153
+alloy_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,230–270,0.2719173
+alloy_holdout,4,CNN + phase attention,6082_W,AA6082,230–270,0.37419
+alloy_holdout,4,CNN + phase attention,6082_DAA_12h@190°C,AA6082,270–330,0.11350748
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@180°C,AA6082,270–330,0.17513996
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@190°C,AA6082,270–330,0.15886207
+alloy_holdout,4,CNN + phase attention,6082_DAA_24h@190°C,AA6082,270–330,0.11393341
+alloy_holdout,4,CNN + phase attention,6082_DAA_2h@180°C,AA6082,270–330,0.16067101
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@180°C,AA6082,270–330,0.14726238
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@190°C,AA6082,270–330,0.13170128
+alloy_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,270–330,0.116434574
+alloy_holdout,4,CNN + phase attention,6082_DAA_4h@180°C,AA6082,270–330,0.14088413
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@180°C,AA6082,270–330,0.14026594
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,270–330,0.121952415
+alloy_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,270–330,0.11353467
+alloy_holdout,4,CNN + phase attention,6082_W,AA6082,270–330,0.114803374
+alloy_holdout,4,CNN + phase attention,6082_DAA_12h@190°C,AA6082,330–400,0.12676525
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@180°C,AA6082,330–400,0.11660615
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@190°C,AA6082,330–400,0.118955255
+alloy_holdout,4,CNN + phase attention,6082_DAA_24h@190°C,AA6082,330–400,0.12919016
+alloy_holdout,4,CNN + phase attention,6082_DAA_2h@180°C,AA6082,330–400,0.1174911
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@180°C,AA6082,330–400,0.11516685
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@190°C,AA6082,330–400,0.12698801
+alloy_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,330–400,0.13750142
+alloy_holdout,4,CNN + phase attention,6082_DAA_4h@180°C,AA6082,330–400,0.11553359
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@180°C,AA6082,330–400,0.11090007
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,330–400,0.1219736
+alloy_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,330–400,0.12376269
+alloy_holdout,4,CNN + phase attention,6082_W,AA6082,330–400,0.09012174
+alloy_holdout,4,CNN + phase attention,6082_DAA_12h@190°C,AA6082,400–580,0.19384211
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@180°C,AA6082,400–580,0.21779032
+alloy_holdout,4,CNN + phase attention,6082_DAA_1h@190°C,AA6082,400–580,0.20636733
+alloy_holdout,4,CNN + phase attention,6082_DAA_24h@190°C,AA6082,400–580,0.2036029
+alloy_holdout,4,CNN + phase attention,6082_DAA_2h@180°C,AA6082,400–580,0.2125678
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@180°C,AA6082,400–580,0.20097049
+alloy_holdout,4,CNN + phase attention,6082_DAA_3h@190°C,AA6082,400–580,0.18196552
+alloy_holdout,4,CNN + phase attention,6082_DAA_48h@190°C,AA6082,400–580,0.22115727
+alloy_holdout,4,CNN + phase attention,6082_DAA_4h@180°C,AA6082,400–580,0.19318457
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@180°C,AA6082,400–580,0.20495658
+alloy_holdout,4,CNN + phase attention,6082_DAA_6h@190°C,AA6082,400–580,0.19600827
+alloy_holdout,4,CNN + phase attention,6082_DAA_9h@190°C,AA6082,400–580,0.20168662
+alloy_holdout,4,CNN + phase attention,6082_W,AA6082,400–580,0.1500837

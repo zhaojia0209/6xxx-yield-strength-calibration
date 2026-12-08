@@ -1,0 +1,17 @@
+extra_warmup_min,protocol,withheld_temperature_c,strategy,first_reference,first_mpa,second_reference,second_mpa,one_reference
+0,Temperature holdout,210,Predictive variance,Zheng_220_05,178.0,Zheng_240_30,234.0,Zheng_240_30
+0,Temperature holdout,210,Nominal strength span,Zheng_220_05,178.0,Zheng_220_30,276.0,Zheng_220_30
+0,Temperature holdout,220,Predictive variance,Zheng_210_15,243.0,Zheng_240_30,234.0,Zheng_240_30
+0,Temperature holdout,220,Nominal strength span,Zheng_210_05,185.0,Zheng_210_40,285.0,Zheng_210_40
+0,Temperature holdout,240,Predictive variance,Zheng_220_05,178.0,Zheng_220_40,275.0,Zheng_220_40
+0,Temperature holdout,240,Nominal strength span,Zheng_210_05,185.0,Zheng_210_40,285.0,Zheng_210_40
+0,Fixed pair,220,Predictive variance,Zheng_210_15,243.0,Zheng_240_30,234.0,Zheng_240_30
+0,Fixed pair,220,Nominal strength span,Zheng_210_05,185.0,Zheng_210_40,285.0,Zheng_210_40
+2,Temperature holdout,210,Predictive variance,Zheng_220_05,178.0,Zheng_240_30,234.0,Zheng_240_30
+2,Temperature holdout,210,Nominal strength span,Zheng_220_30,276.0,Zheng_240_40,218.0,Zheng_220_30
+2,Temperature holdout,220,Predictive variance,Zheng_210_15,243.0,Zheng_240_30,234.0,Zheng_240_30
+2,Temperature holdout,220,Nominal strength span,Zheng_210_05,185.0,Zheng_210_40,285.0,Zheng_210_40
+2,Temperature holdout,240,Predictive variance,Zheng_220_05,178.0,Zheng_220_40,275.0,Zheng_220_40
+2,Temperature holdout,240,Nominal strength span,Zheng_210_05,185.0,Zheng_210_40,285.0,Zheng_210_40
+2,Fixed pair,220,Predictive variance,Zheng_210_15,243.0,Zheng_240_30,234.0,Zheng_240_30
+2,Fixed pair,220,Nominal strength span,Zheng_210_05,185.0,Zheng_210_40,285.0,Zheng_210_40

@@ -1,0 +1,370 @@
+setting,protocol,doi,series,model,condition_id,temperature_c,time_h,references,observed_mpa,prediction_mpa,budget
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Uncalibrated,He_175_4,175.0,4.0,,350.0,330.67101777129056,0
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_4,175.0,4.0,He_175_8,350.0,373.6521559286366,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_4,175.0,4.0,He_175_8,350.0,368.9773678649421,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_4,175.0,4.0,He_175_8 | He_175_48,350.0,347.410413980527,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_4,175.0,4.0,He_175_8 | He_175_48,350.0,375.47223844857626,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_4,175.0,4.0,He_175_8 | He_175_48 | He_175_24,350.0,355.6073089261931,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_4,175.0,4.0,He_175_8 | He_175_48 | He_175_24,350.0,373.46472987888757,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_4,175.0,4.0,He_175_8 | He_175_48 | He_175_24 | He_175_14,350.0,359.09206539750977,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_4,175.0,4.0,He_175_8 | He_175_48 | He_175_24 | He_175_14,350.0,373.8858482034089,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Uncalibrated,He_175_8,175.0,8.0,,376.67,333.688861842654,0
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_8,175.0,8.0,He_175_48,376.67,324.1865161037807,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_8,175.0,8.0,He_175_48,376.67,328.22664076948587,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_8,175.0,8.0,He_175_4 | He_175_48,376.67,338.60218008757204,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_8,175.0,8.0,He_175_4 | He_175_48,376.67,348.01638809239466,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_8,175.0,8.0,He_175_4 | He_175_48 | He_175_14,376.67,349.9228463526557,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_8,175.0,8.0,He_175_4 | He_175_48 | He_175_14,376.67,365.1496930281889,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_8,175.0,8.0,He_175_4 | He_175_48 | He_175_14 | He_175_24,376.67,356.19687048671403,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_8,175.0,8.0,He_175_4 | He_175_48 | He_175_14 | He_175_24,376.67,364.9064854629721,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Uncalibrated,He_175_14,175.0,14.0,,369.0,330.1246829598308,0
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_14,175.0,14.0,He_175_8,369.0,373.10582111717684,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_14,175.0,14.0,He_175_8,369.0,371.2574743824156,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_14,175.0,14.0,He_175_8 | He_175_48,369.0,346.8640791690672,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_14,175.0,14.0,He_175_8 | He_175_48,369.0,362.3754547407246,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_14,175.0,14.0,He_175_8 | He_175_48 | He_175_4,369.0,347.7272745088916,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_14,175.0,14.0,He_175_8 | He_175_48 | He_175_4,369.0,363.35152830240105,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_14,175.0,14.0,He_175_8 | He_175_48 | He_175_4 | He_175_24,369.0,353.65914688318503,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_14,175.0,14.0,He_175_8 | He_175_48 | He_175_4 | He_175_24,369.0,375.86265821674266,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Uncalibrated,He_175_24,175.0,24.0,,363.0,321.6699189537652,0
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_24,175.0,24.0,He_175_8,363.0,364.65105711111124,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_24,175.0,24.0,He_175_8,363.0,359.11243929222707,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_24,175.0,24.0,He_175_8 | He_175_48,363.0,338.4093151630016,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_24,175.0,24.0,He_175_8 | He_175_48,363.0,339.73082719989736,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_24,175.0,24.0,He_175_8 | He_175_48 | He_175_4,363.0,339.272510502826,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_24,175.0,24.0,He_175_8 | He_175_48 | He_175_4,363.0,340.59954641662927,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_24,175.0,24.0,He_175_8 | He_175_48 | He_175_4 | He_175_14,363.0,344.59069187560306,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_24,175.0,24.0,He_175_8 | He_175_48 | He_175_4 | He_175_14,363.0,344.47455246082643,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Uncalibrated,He_175_48,175.0,48.0,,290.0,299.50234573887326,0
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_48,175.0,48.0,He_175_24,290.0,340.83242678510805,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_48,175.0,48.0,He_175_24,290.0,337.28539935814445,1
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_48,175.0,48.0,He_175_4 | He_175_24,290.0,329.83187737634535,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_48,175.0,48.0,He_175_4 | He_175_24,290.0,340.2316190886536,2
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_48,175.0,48.0,He_175_4 | He_175_24 | He_175_8,290.0,334.0490795496367,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_48,175.0,48.0,He_175_4 | He_175_24 | He_175_8,290.0,338.7213313927997,3
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Offset,He_175_48,175.0,48.0,He_175_4 | He_175_24 | He_175_8 | He_175_14,290.0,335.1312253569881,4
+AA6082 benchmark,Condition holdout,10.3390/met9020173,"Direct aging, 175 °C",Clock + discrepancy,He_175_48,175.0,48.0,He_175_4 | He_175_24 | He_175_8 | He_175_14,290.0,339.52454872674787,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_2,160.0,2.0,,236.0,262.1132532127939,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_2,160.0,2.0,VAW_160_4,236.0,232.42614647982572,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_2,160.0,2.0,VAW_160_4,236.0,238.62672712104768,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_2,160.0,2.0,VAW_160_4 | VAW_190_16,236.0,223.05195579786323,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_2,160.0,2.0,VAW_160_4 | VAW_190_16,236.0,233.9334946317565,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_2,160.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32,236.0,228.7144378693783,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_2,160.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32,236.0,235.12361456236323,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_2,160.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,236.0,228.93470994368596,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_2,160.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,236.0,235.0121881554579,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_4,160.0,4.0,,267.0,296.6871067329682,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_4,160.0,4.0,VAW_175_2,267.0,264.4879630022673,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_4,160.0,4.0,VAW_175_2,267.0,268.5607820964197,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16,267.0,256.3697908191712,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16,267.0,266.8623666570402,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16 | VAW_160_16,267.0,262.070948235757,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16 | VAW_160_16,267.0,272.4040444219452,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16 | VAW_160_16 | VAW_190_32,267.0,262.4244414647037,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16 | VAW_160_16 | VAW_190_32,267.0,271.02211630144825,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_8,160.0,8.0,,296.0,324.63607502939414,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_8,160.0,8.0,VAW_160_4,296.0,294.94896829642596,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_8,160.0,8.0,VAW_160_4,296.0,294.18295238359457,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_8,160.0,8.0,VAW_160_4 | VAW_190_16,296.0,285.57477761446347,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_8,160.0,8.0,VAW_160_4 | VAW_190_16,296.0,290.7580517584199,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_8,160.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32,296.0,291.23725968597853,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_8,160.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32,296.0,294.2688166897617,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_8,160.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,296.0,291.4575317602862,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_8,160.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,296.0,294.288311685043,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_16,160.0,16.0,,311.0,334.21384366403964,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_16,160.0,16.0,VAW_160_4,311.0,304.52673693107147,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_16,160.0,16.0,VAW_160_4,311.0,309.49230088122044,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_16,160.0,16.0,VAW_160_4 | VAW_190_16,311.0,295.152546249109,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_16,160.0,16.0,VAW_160_4 | VAW_190_16,311.0,298.431471762347,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_16,160.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32,311.0,300.81502832062404,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_16,160.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32,311.0,307.3697512315704,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_16,160.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,311.0,301.0353003949317,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_16,160.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,311.0,307.385559501761,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_32,160.0,32.0,,311.0,333.07385120038543,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_32,160.0,32.0,VAW_160_4,311.0,303.38674446741726,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_32,160.0,32.0,VAW_160_4,311.0,312.0497063054058,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_32,160.0,32.0,VAW_160_4 | VAW_190_16,311.0,294.01255378545477,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_32,160.0,32.0,VAW_160_4 | VAW_190_16,311.0,296.80558188389756,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_32,160.0,32.0,VAW_160_4 | VAW_190_16 | VAW_190_2,311.0,296.19374390837,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_32,160.0,32.0,VAW_160_4 | VAW_190_16 | VAW_190_2,311.0,297.208391088889,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_32,160.0,32.0,VAW_160_4 | VAW_190_16 | VAW_190_2 | VAW_160_16,311.0,299.61030981536396,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_32,160.0,32.0,VAW_160_4 | VAW_190_16 | VAW_190_2 | VAW_160_16,311.0,307.07251821466576,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_2,175.0,2.0,,280.0,312.1991437307009,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_2,175.0,2.0,VAW_160_4,280.0,282.5120369977327,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_2,175.0,2.0,VAW_160_4,280.0,282.2255057880805,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16,280.0,273.1378463157702,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16,280.0,280.91605729115173,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32,280.0,278.8003283872853,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32,280.0,282.49035107458604,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,280.0,279.02060046159295,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,280.0,282.20133246560897,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_4,175.0,4.0,,302.0,330.67101777129056,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_4,175.0,4.0,VAW_160_4,302.0,300.9839110383224,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_4,175.0,4.0,VAW_160_4,302.0,302.31084126510353,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16,302.0,291.6097203563599,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16,302.0,295.56196032514566,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32,302.0,297.27220242787496,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32,302.0,295.99252806431963,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,302.0,297.49247450218263,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,302.0,295.8192897394365,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_8,175.0,8.0,,307.0,333.688861842654,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_8,175.0,8.0,VAW_160_4,307.0,304.0017551096858,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_8,175.0,8.0,VAW_160_4,307.0,310.1124959566472,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16,307.0,294.6275644277233,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16,307.0,295.959503157912,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32,307.0,300.2900464992384,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32,307.0,297.53691416876154,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,307.0,300.51031857354604,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,307.0,297.4896086234746,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_16,175.0,16.0,,284.0,328.565877942592,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_16,175.0,16.0,VAW_160_4,284.0,298.87877120962384,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_16,175.0,16.0,VAW_160_4,284.0,307.22087021337785,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16,284.0,289.50458052766135,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16,284.0,288.7166207387813,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32,284.0,295.1670625991764,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32,284.0,293.8272458366065,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,284.0,295.3873346734841,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,284.0,293.83812865634917,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_32,175.0,32.0,,269.0,314.51038398856497,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_32,175.0,32.0,VAW_160_4,269.0,284.8232772555968,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_32,175.0,32.0,VAW_160_4,269.0,292.66955254545354,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16,269.0,275.4490865736343,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16,269.0,272.91351481755146,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32,269.0,281.11156864514936,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32,269.0,281.1994924474578,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,269.0,281.33184071945703,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,269.0,281.20412049174735,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_2,190.0,2.0,,300.0,332.517727046185,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_2,190.0,2.0,VAW_160_4,300.0,302.8306203132168,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_2,190.0,2.0,VAW_160_4,300.0,307.5277945510742,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_190_16,300.0,293.4564296312543,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_190_16,300.0,297.8333588846759,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32,300.0,299.11891170276937,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32,300.0,300.4897192066882,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_4,300.0,297.1064779107776,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_4,300.0,296.114059277994,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_4,190.0,4.0,,290.0,331.44855051138285,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_4,190.0,4.0,VAW_160_4,290.0,301.7614437784147,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_4,190.0,4.0,VAW_160_4,290.0,309.45593229231247,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_190_16,290.0,292.3872530964522,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_190_16,290.0,294.2745773680245,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32,290.0,298.04973516796724,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32,290.0,295.5185823632107,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,290.0,298.2700072422749,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,290.0,295.2056513017783,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_8,190.0,8.0,,276.0,322.2443639279484,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_8,190.0,8.0,VAW_160_4,276.0,292.55725719498025,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_8,190.0,8.0,VAW_160_4,276.0,300.7614610491908,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_190_16,276.0,283.18306651301776,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_190_16,276.0,281.2240822847295,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32,276.0,288.8455485845328,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32,276.0,281.50686860049876,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,276.0,289.0658206588405,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,276.0,281.376647936025,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_16,190.0,16.0,,253.0,301.4354880968931,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_16,190.0,16.0,VAW_175_32,253.0,255.92510410832813,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_16,190.0,16.0,VAW_175_32,253.0,253.4906592186084,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32,253.0,263.83674273612655,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32,253.0,254.8076577737056,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32 | VAW_190_4,253.0,262.5534743525878,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32 | VAW_190_4,253.0,251.85860750065774,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32 | VAW_190_4 | VAW_190_32,253.0,263.97343139330803,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32 | VAW_190_4 | VAW_190_32,253.0,261.7468231621967,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_32,190.0,32.0,,215.0,248.20218558142443,0
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_32,190.0,32.0,VAW_160_4,215.0,218.51507884845626,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_32,190.0,32.0,VAW_160_4,215.0,239.9843152839235,1
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_190_16,215.0,209.14088816649377,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_190_16,215.0,202.41344163563167,2
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32,215.0,214.80337023800882,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32,215.0,205.48575426435133,3
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,215.0,215.0236423123165,4
+AA6082 benchmark,Condition holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,215.0,205.4636290582128,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_2,160.0,2.0,,236.0,262.1132532127939,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_4,160.0,4.0,,267.0,296.6871067329682,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_8,160.0,8.0,,296.0,324.63607502939414,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_16,160.0,16.0,,311.0,334.21384366403964,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_160_32,160.0,32.0,,311.0,333.07385120038543,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_2,160.0,2.0,VAW_175_2,236.0,229.914109482093,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_4,160.0,4.0,VAW_175_2,267.0,264.4879630022673,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_8,160.0,8.0,VAW_175_2,296.0,292.43693129869325,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_16,160.0,16.0,VAW_175_2,311.0,302.01469993333876,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_32,160.0,32.0,VAW_175_2,311.0,300.87470746968455,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_2,160.0,2.0,VAW_175_2,236.0,238.75161447862084,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_4,160.0,4.0,VAW_175_2,267.0,268.5607820964197,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_8,160.0,8.0,VAW_175_2,296.0,295.0079307871537,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_16,160.0,16.0,VAW_175_2,311.0,309.2776696414972,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_32,160.0,32.0,VAW_175_2,311.0,310.91945705671725,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_2,160.0,2.0,VAW_175_2 | VAW_190_16,236.0,221.79593729899693,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16,267.0,256.3697908191712,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_8,160.0,8.0,VAW_175_2 | VAW_190_16,296.0,284.3187591155972,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_16,160.0,16.0,VAW_175_2 | VAW_190_16,311.0,293.8965277502427,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_32,160.0,32.0,VAW_175_2 | VAW_190_16,311.0,292.7565352865885,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_2,160.0,2.0,VAW_175_2 | VAW_190_16,236.0,233.81299856915206,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16,267.0,266.8623666570402,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_8,160.0,8.0,VAW_175_2 | VAW_190_16,296.0,290.70156845710176,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_16,160.0,16.0,VAW_175_2 | VAW_190_16,311.0,298.5672412711327,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_32,160.0,32.0,VAW_175_2 | VAW_190_16,311.0,296.8889943431337,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_2,160.0,2.0,VAW_175_2 | VAW_190_16 | VAW_175_16,236.0,220.3797499560652,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16 | VAW_175_16,267.0,254.9536034762395,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_8,160.0,8.0,VAW_175_2 | VAW_190_16 | VAW_175_16,296.0,282.90257177266545,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_16,160.0,16.0,VAW_175_2 | VAW_190_16 | VAW_175_16,311.0,292.48034040731096,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_32,160.0,32.0,VAW_175_2 | VAW_190_16 | VAW_175_16,311.0,291.34034794365675,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_2,160.0,2.0,VAW_175_2 | VAW_190_16 | VAW_175_16,236.0,231.94148392679799,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16 | VAW_175_16,267.0,263.8859922190609,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_8,160.0,8.0,VAW_175_2 | VAW_190_16 | VAW_175_16,296.0,286.5980733188338,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_16,160.0,16.0,VAW_175_2 | VAW_190_16 | VAW_175_16,311.0,293.91472227831036,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_32,160.0,32.0,VAW_175_2 | VAW_190_16 | VAW_175_16,311.0,293.1672690816843,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_2,160.0,2.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,236.0,222.5125793748913,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,267.0,257.08643289506557,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_8,160.0,8.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,296.0,285.03540119149153,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_16,160.0,16.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,311.0,294.61316982613704,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_160_32,160.0,32.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,311.0,293.47317736248283,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_2,160.0,2.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,236.0,231.26545100090948,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_4,160.0,4.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,267.0,262.04103019719554,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_8,160.0,8.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,296.0,285.3645136956028,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_16,160.0,16.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,311.0,294.4361304123516,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_160_32,160.0,32.0,VAW_175_2 | VAW_190_16 | VAW_175_16 | VAW_190_32,311.0,296.24194032245913,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_2,175.0,2.0,,280.0,312.1991437307009,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_4,175.0,4.0,,302.0,330.67101777129056,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_8,175.0,8.0,,307.0,333.688861842654,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_16,175.0,16.0,,284.0,328.565877942592,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_175_32,175.0,32.0,,269.0,314.51038398856497,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_2,175.0,2.0,VAW_160_4,280.0,282.5120369977327,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_4,175.0,4.0,VAW_160_4,302.0,300.9839110383224,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_8,175.0,8.0,VAW_160_4,307.0,304.0017551096858,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_16,175.0,16.0,VAW_160_4,284.0,298.87877120962384,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_32,175.0,32.0,VAW_160_4,269.0,284.8232772555968,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_2,175.0,2.0,VAW_160_4,280.0,282.2255057880805,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_4,175.0,4.0,VAW_160_4,302.0,302.31084126510353,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_8,175.0,8.0,VAW_160_4,307.0,310.1124959566472,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_16,175.0,16.0,VAW_160_4,284.0,307.22087021337785,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_32,175.0,32.0,VAW_160_4,269.0,292.66955254545354,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16,280.0,273.1378463157702,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16,302.0,291.6097203563599,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16,307.0,294.6275644277233,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16,284.0,289.50458052766135,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16,269.0,275.4490865736343,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16,280.0,280.91605729115173,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16,302.0,295.56196032514566,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16,307.0,295.959503157912,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16,284.0,288.7166207387813,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16,269.0,272.91351481755146,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32,280.0,278.8003283872853,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32,302.0,297.27220242787496,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32,307.0,300.2900464992384,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32,284.0,295.1670625991764,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32,269.0,281.11156864514936,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32,280.0,282.49035107458604,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32,302.0,295.99252806431963,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32,307.0,297.53691416876154,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32,284.0,293.8272458366065,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32,269.0,281.1994924474578,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,280.0,279.02060046159295,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,302.0,297.49247450218263,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,307.0,300.51031857354604,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,284.0,295.3873346734841,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,269.0,281.33184071945703,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_2,175.0,2.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,280.0,282.20133246560897,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_4,175.0,4.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,302.0,295.8192897394365,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_8,175.0,8.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,307.0,297.4896086234746,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_16,175.0,16.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,284.0,293.83812865634917,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_175_32,175.0,32.0,VAW_160_4 | VAW_190_16 | VAW_160_32 | VAW_190_2,269.0,281.20412049174735,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_2,190.0,2.0,,300.0,332.517727046185,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_4,190.0,4.0,,290.0,331.44855051138285,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_8,190.0,8.0,,276.0,322.2443639279484,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_16,190.0,16.0,,253.0,301.4354880968931,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Uncalibrated,VAW_190_32,190.0,32.0,,215.0,248.20218558142443,0
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_2,190.0,2.0,VAW_175_32,300.0,287.00734305762,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_4,190.0,4.0,VAW_175_32,290.0,285.9381665228179,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_8,190.0,8.0,VAW_175_32,276.0,276.73397993938346,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_16,190.0,16.0,VAW_175_32,253.0,255.92510410832813,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_32,190.0,32.0,VAW_175_32,215.0,202.69180159285946,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_2,190.0,2.0,VAW_175_32,300.0,300.2169955693149,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_4,190.0,4.0,VAW_175_32,290.0,298.4824466945954,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_8,190.0,8.0,VAW_175_32,276.0,284.7034055675484,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_16,190.0,16.0,VAW_175_32,253.0,253.4906592186084,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_32,190.0,32.0,VAW_175_32,215.0,211.35970571316415,1
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_175_32,300.0,294.91898168541843,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_175_32,290.0,293.8498051506163,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_175_32,276.0,284.6456185671819,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32,253.0,263.83674273612655,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_175_32,215.0,210.6034402206579,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_175_32,300.0,297.9915663985512,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_175_32,290.0,295.6134865579241,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_175_32,276.0,283.42438705660305,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32,253.0,254.8076577737056,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_175_32,215.0,203.30631237702087,2
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_175_32 | VAW_175_4,300.0,297.89489088191044,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_175_32 | VAW_175_4,290.0,296.8257143471083,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_175_32 | VAW_175_4,276.0,287.6215277636739,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32 | VAW_175_4,253.0,266.81265193261856,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_175_32 | VAW_175_4,215.0,213.5793494171499,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_175_32 | VAW_175_4,300.0,302.4411377762225,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_175_32 | VAW_175_4,290.0,301.1864657841491,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_175_32 | VAW_175_4,276.0,288.0965531333878,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32 | VAW_175_4,253.0,258.319034069173,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_175_32 | VAW_175_4,215.0,205.6191576593778,3
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,300.0,300.7471390069692,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,290.0,299.67796247216705,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,276.0,290.47377588873263,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,253.0,269.6649000576773,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Offset,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,215.0,216.43159754220864,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_2,190.0,2.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,300.0,302.8057460817106,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_4,190.0,4.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,290.0,301.39541502974424,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_8,190.0,8.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,276.0,288.95723739208637,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_16,190.0,16.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,253.0,257.742059837477,4
+AA6082 benchmark,Temperature holdout,10.1007/978-3-540-69451-9_3,VAW extrusion,Clock + discrepancy,VAW_190_32,190.0,32.0,VAW_160_4 | VAW_175_32 | VAW_175_4 | VAW_160_16,215.0,202.5756249273798,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Uncalibrated,HZG_193_1,193.0,0.0634602,,83.0,217.56005147420794,0
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_1,193.0,0.0634602,HZG_193_2,83.0,46.266970389839656,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_1,193.0,0.0634602,HZG_193_2,83.0,55.89649546700304,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_1,193.0,0.0634602,HZG_193_2 | HZG_193_5,83.0,98.77548093547941,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_1,193.0,0.0634602,HZG_193_2 | HZG_193_5,83.0,67.35606778795054,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_1,193.0,0.0634602,HZG_193_2 | HZG_193_5 | HZG_193_3,83.0,97.95451623144993,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_1,193.0,0.0634602,HZG_193_2 | HZG_193_5 | HZG_193_3,83.0,66.47928262385199,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_1,193.0,0.0634602,HZG_193_2 | HZG_193_5 | HZG_193_3 | HZG_193_6,83.0,109.4134604756944,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_1,193.0,0.0634602,HZG_193_2 | HZG_193_5 | HZG_193_3 | HZG_193_6,83.0,66.43043634869956,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Uncalibrated,HZG_193_2,193.0,0.171552,,80.0,251.29308108436828,0
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_2,193.0,0.171552,HZG_193_3,80.0,130.04561643355123,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_2,193.0,0.171552,HZG_193_3,80.0,145.86303882053554,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_2,193.0,0.171552,HZG_193_3 | HZG_193_5,80.0,157.53131876241537,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_2,193.0,0.171552,HZG_193_3 | HZG_193_5,80.0,149.13125312268627,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_2,193.0,0.171552,HZG_193_3 | HZG_193_5 | HZG_193_1,80.0,143.931889044997,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_2,193.0,0.171552,HZG_193_3 | HZG_193_5 | HZG_193_1,80.0,129.21585837623732,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_2,193.0,0.171552,HZG_193_3 | HZG_193_5 | HZG_193_1 | HZG_193_6,80.0,152.3297474883948,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_2,193.0,0.171552,HZG_193_3 | HZG_193_5 | HZG_193_1 | HZG_193_6,80.0,127.46598435326261,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Uncalibrated,HZG_193_3,193.0,0.500624,,180.0,301.24746465081705,0
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_3,193.0,0.500624,HZG_193_2,180.0,129.95438356644877,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_3,193.0,0.500624,HZG_193_2,180.0,133.4359505958503,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_3,193.0,0.500624,HZG_193_2 | HZG_193_5,180.0,182.46289411208852,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_3,193.0,0.500624,HZG_193_2 | HZG_193_5,180.0,150.28118573006464,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_3,193.0,0.500624,HZG_193_2 | HZG_193_5 | HZG_193_4,180.0,195.3388077284547,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_3,193.0,0.500624,HZG_193_2 | HZG_193_5 | HZG_193_4,180.0,163.48038229252305,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_3,193.0,0.500624,HZG_193_2 | HZG_193_5 | HZG_193_4 | HZG_193_6,180.0,203.37353239260023,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_3,193.0,0.500624,HZG_193_2 | HZG_193_5 | HZG_193_4 | HZG_193_6,180.0,163.26488613939048,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Uncalibrated,HZG_193_4,193.0,1.4061,,251.0,331.15682968963006,0
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_4,193.0,1.4061,HZG_193_2,251.0,159.86374860526178,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_4,193.0,1.4061,HZG_193_2,251.0,185.14962087938085,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_4,193.0,1.4061,HZG_193_2 | HZG_193_5,251.0,212.37225915090153,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_4,193.0,1.4061,HZG_193_2 | HZG_193_5,251.0,231.8848429289311,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_4,193.0,1.4061,HZG_193_2 | HZG_193_5 | HZG_193_3,251.0,211.55129444687205,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_4,193.0,1.4061,HZG_193_2 | HZG_193_5 | HZG_193_3,251.0,247.80373665510308,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_4,193.0,1.4061,HZG_193_2 | HZG_193_5 | HZG_193_3 | HZG_193_6,251.0,223.0102386911165,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_4,193.0,1.4061,HZG_193_2 | HZG_193_5 | HZG_193_3 | HZG_193_6,251.0,249.0155096510003,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Uncalibrated,HZG_193_5,193.0,2.79911,,266.0,332.2760599930887,0
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_5,193.0,2.79911,HZG_193_2,266.0,160.98297890872044,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_5,193.0,2.79911,HZG_193_2,266.0,201.66501617133486,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_5,193.0,2.79911,HZG_193_2 | HZG_193_6,266.0,209.74464031801455,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_5,193.0,2.79911,HZG_193_2 | HZG_193_6,266.0,236.73153918501072,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_5,193.0,2.79911,HZG_193_2 | HZG_193_6 | HZG_193_4,266.0,223.86950364649593,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_5,193.0,2.79911,HZG_193_2 | HZG_193_6 | HZG_193_4,266.0,260.34012655381986,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_5,193.0,2.79911,HZG_193_2 | HZG_193_6 | HZG_193_4 | HZG_193_1,266.0,217.33112986459213,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_5,193.0,2.79911,HZG_193_2 | HZG_193_6 | HZG_193_4 | HZG_193_1,266.0,260.43283736736913,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Uncalibrated,HZG_193_6,193.0,6.01514,,250.0,323.7697582657801,0
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_6,193.0,6.01514,HZG_193_2,250.0,152.47667718141184,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_6,193.0,6.01514,HZG_193_2,250.0,202.76752304927078,1
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_6,193.0,6.01514,HZG_193_2 | HZG_193_5,250.0,204.9851877270516,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_6,193.0,6.01514,HZG_193_2 | HZG_193_5,250.0,259.68742268314895,2
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_6,193.0,6.01514,HZG_193_2 | HZG_193_5 | HZG_193_3,250.0,204.16422302302212,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_6,193.0,6.01514,HZG_193_2 | HZG_193_5 | HZG_193_3,250.0,255.3066433183863,3
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Offset,HZG_193_6,193.0,6.01514,HZG_193_2 | HZG_193_5 | HZG_193_3 | HZG_193_1,250.0,200.42559396515963,4
+AA6082 benchmark,Condition holdout,10.4028/www.scientific.net/MSF.941.1411,Salt-bath aging,Clock + discrepancy,HZG_193_6,193.0,6.01514,HZG_193_2 | HZG_193_5 | HZG_193_3 | HZG_193_1,250.0,255.50339176849315,4

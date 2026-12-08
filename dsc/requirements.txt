@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.7.2
+torch==2.7.1+cpu
+matplotlib==3.11.2

@@ -1,5 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
-Warning: root was declared with const; use let for reassignable variables.
 # Tensile-reference calibration in 6xxx aluminium alloys
 
 Data and calculations supporting *Sparse tensile calibration of precipitation-based yield-strength predictions in 6xxx aluminium alloys*.

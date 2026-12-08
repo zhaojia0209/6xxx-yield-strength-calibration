@@ -1,0 +1,27 @@
+source,condition_id,ys_mpa,final_temperature_c,final_time_h,room_temperature_storage_h,preaging_min_185c,source_locator,url,timing_assumption,kind
+"Direct aging, 175 °C",He_175_4,350,175,4,0,0,Fig. 2 and text,https://doi.org/10.3390/met9020173,Direct aging; zero unreported handling time,Tensile marker
+"Direct aging, 175 °C",He_175_8,376.67,175,8,0,0,Fig. 2 and text,https://doi.org/10.3390/met9020173,Direct aging; zero unreported handling time,Tensile marker
+"Direct aging, 175 °C",He_175_14,369,175,14,0,0,Fig. 2 and text,https://doi.org/10.3390/met9020173,Direct aging; zero unreported handling time,Tensile marker
+"Direct aging, 175 °C",He_175_24,363,175,24,0,0,Fig. 2 and text,https://doi.org/10.3390/met9020173,Direct aging; zero unreported handling time,Tensile marker
+"Direct aging, 175 °C",He_175_48,290,175,48,0,0,Fig. 2 and text,https://doi.org/10.3390/met9020173,Direct aging; zero unreported handling time,Tensile marker
+VAW extrusion,VAW_160_2,236,160,2,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_160_4,267,160,4,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_160_8,296,160,8,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_160_16,311,160,16,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_160_32,311,160,32,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_175_2,280,175,2,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_175_4,302,175,4,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_175_8,307,175,8,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_175_16,284,175,16,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_175_32,269,175,32,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_190_2,300,190,2,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_190_4,290,190,4,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_190_8,276,190,8,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_190_16,253,190,16,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+VAW extrusion,VAW_190_32,215,190,32,0,0,"Fig. 3.2.21, p. 148",https://doi.org/10.1007/978-3-540-69451-9_3,"530 °C/20 min, water quenched, zero unreported transfer time",Tensile marker
+Salt-bath aging,HZG_193_1,83,193,0.0634602,0,0,Fig. 2,https://doi.org/10.4028/www.scientific.net/MSF.941.1411,"525 °C/30 min, water quenched and immediately salt-bath aged",Tensile marker
+Salt-bath aging,HZG_193_2,80,193,0.171552,0,0,Fig. 2,https://doi.org/10.4028/www.scientific.net/MSF.941.1411,"525 °C/30 min, water quenched and immediately salt-bath aged",Tensile marker
+Salt-bath aging,HZG_193_3,180,193,0.500624,0,0,Fig. 2,https://doi.org/10.4028/www.scientific.net/MSF.941.1411,"525 °C/30 min, water quenched and immediately salt-bath aged",Tensile marker
+Salt-bath aging,HZG_193_4,251,193,1.4061,0,0,Fig. 2,https://doi.org/10.4028/www.scientific.net/MSF.941.1411,"525 °C/30 min, water quenched and immediately salt-bath aged",Tensile marker
+Salt-bath aging,HZG_193_5,266,193,2.79911,0,0,Fig. 2,https://doi.org/10.4028/www.scientific.net/MSF.941.1411,"525 °C/30 min, water quenched and immediately salt-bath aged",Tensile marker
+Salt-bath aging,HZG_193_6,250,193,6.01514,0,0,Fig. 2,https://doi.org/10.4028/www.scientific.net/MSF.941.1411,"525 °C/30 min, water quenched and immediately salt-bath aged",Tensile marker

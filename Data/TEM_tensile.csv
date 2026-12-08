@@ -1,0 +1,6 @@
+﻿thermal_route,yield_strength_mpa,source_locator,source_id,title,doi,source_url
+SHT,64,Table 3,6XXX-001,Accelerating precipitation hardening by natural aging in a 6082 Al–Mg–Si alloy,10.1016/j.actamat.2024.120396,https://doi.org/10.1016/j.actamat.2024.120396
+PA_5min,105,Table 3,6XXX-001,Accelerating precipitation hardening by natural aging in a 6082 Al–Mg–Si alloy,10.1016/j.actamat.2024.120396,https://doi.org/10.1016/j.actamat.2024.120396
+DAA_6h,287,Table 3,6XXX-001,Accelerating precipitation hardening by natural aging in a 6082 Al–Mg–Si alloy,10.1016/j.actamat.2024.120396,https://doi.org/10.1016/j.actamat.2024.120396
+NA_30d_AA_6h,279,Table 3,6XXX-001,Accelerating precipitation hardening by natural aging in a 6082 Al–Mg–Si alloy,10.1016/j.actamat.2024.120396,https://doi.org/10.1016/j.actamat.2024.120396
+PA_NA_30d_AA_4h,296,Table 3,6XXX-001,Accelerating precipitation hardening by natural aging in a 6082 Al–Mg–Si alloy,10.1016/j.actamat.2024.120396,https://doi.org/10.1016/j.actamat.2024.120396

@@ -1,0 +1,91 @@
+﻿protocol,fold,model,selection
+condition_holdout,1,Mean,{}
+condition_holdout,1,Ridge,{'alpha': 10}
+condition_holdout,1,LASSO,{'alpha': 0.003}
+condition_holdout,1,PLS,{'n_components': 6}
+condition_holdout,1,RBF-SVR,"{'C': 32.0, 'gamma': 0.001}"
+condition_holdout,1,Random forest,"{'max_features': 0.25, 'min_samples_leaf': 1}"
+condition_holdout,1,MLP residual,"{'ridge': 10, 'epochs': [3, 4, 30]}"
+condition_holdout,1,CNN + mean,"{'ridge': 10, 'epochs': [1, 1, 10]}"
+condition_holdout,1,CNN + attention,"{'ridge': 10, 'epochs': [1, 1, 30]}"
+condition_holdout,1,CNN + phase attention,"{'ridge': 10, 'epochs': [64, 1, 10]}"
+condition_holdout,2,Mean,{}
+condition_holdout,2,Ridge,{'alpha': 1}
+condition_holdout,2,LASSO,{'alpha': 0.0008}
+condition_holdout,2,PLS,{'n_components': 8}
+condition_holdout,2,RBF-SVR,"{'C': 32.0, 'gamma': 0.00025}"
+condition_holdout,2,Random forest,"{'max_features': 0.25, 'min_samples_leaf': 1}"
+condition_holdout,2,MLP residual,"{'ridge': 1, 'epochs': [67, 6, 62]}"
+condition_holdout,2,CNN + mean,"{'ridge': 1, 'epochs': [1, 1, 57]}"
+condition_holdout,2,CNN + attention,"{'ridge': 1, 'epochs': [1, 1, 53]}"
+condition_holdout,2,CNN + phase attention,"{'ridge': 1, 'epochs': [1, 1, 49]}"
+condition_holdout,3,Mean,{}
+condition_holdout,3,Ridge,{'alpha': 10}
+condition_holdout,3,LASSO,{'alpha': 0.012}
+condition_holdout,3,PLS,{'n_components': 6}
+condition_holdout,3,RBF-SVR,"{'C': 32.0, 'gamma': 0.00025}"
+condition_holdout,3,Random forest,"{'max_features': 0.25, 'min_samples_leaf': 1}"
+condition_holdout,3,MLP residual,"{'ridge': 10, 'epochs': [40, 1, 10]}"
+condition_holdout,3,CNN + mean,"{'ridge': 10, 'epochs': [15, 7, 50]}"
+condition_holdout,3,CNN + attention,"{'ridge': 10, 'epochs': [14, 7, 53]}"
+condition_holdout,3,CNN + phase attention,"{'ridge': 10, 'epochs': [13, 7, 53]}"
+condition_holdout,4,Mean,{}
+condition_holdout,4,Ridge,{'alpha': 10}
+condition_holdout,4,LASSO,{'alpha': 0.012}
+condition_holdout,4,PLS,{'n_components': 8}
+condition_holdout,4,RBF-SVR,"{'C': 32.0, 'gamma': 0.00025}"
+condition_holdout,4,Random forest,"{'max_features': 0.7, 'min_samples_leaf': 1}"
+condition_holdout,4,MLP residual,"{'ridge': 10, 'epochs': [51, 1, 5]}"
+condition_holdout,4,CNN + mean,"{'ridge': 10, 'epochs': [70, 13, 24]}"
+condition_holdout,4,CNN + attention,"{'ridge': 10, 'epochs': [31, 13, 48]}"
+condition_holdout,4,CNN + phase attention,"{'ridge': 10, 'epochs': [28, 11, 47]}"
+condition_holdout,5,Mean,{}
+condition_holdout,5,Ridge,{'alpha': 1}
+condition_holdout,5,LASSO,{'alpha': 0.003}
+condition_holdout,5,PLS,{'n_components': 8}
+condition_holdout,5,RBF-SVR,"{'C': 32.0, 'gamma': 0.00025}"
+condition_holdout,5,Random forest,"{'max_features': 0.25, 'min_samples_leaf': 1}"
+condition_holdout,5,MLP residual,"{'ridge': 1, 'epochs': [1, 11, 1]}"
+condition_holdout,5,CNN + mean,"{'ridge': 1, 'epochs': [13, 1, 9]}"
+condition_holdout,5,CNN + attention,"{'ridge': 1, 'epochs': [13, 1, 9]}"
+condition_holdout,5,CNN + phase attention,"{'ridge': 1, 'epochs': [11, 1, 8]}"
+alloy_holdout,1,Mean,{}
+alloy_holdout,1,Ridge,{'alpha': 1000}
+alloy_holdout,1,LASSO,{'alpha': 0.12}
+alloy_holdout,1,PLS,{'n_components': 2}
+alloy_holdout,1,RBF-SVR,"{'C': 1.0, 'gamma': 0.004}"
+alloy_holdout,1,Random forest,"{'max_features': 0.25, 'min_samples_leaf': 3}"
+alloy_holdout,1,MLP residual,"{'ridge': 1000, 'epochs': [1, 13, 32]}"
+alloy_holdout,1,CNN + mean,"{'ridge': 1000, 'epochs': [45, 1, 36]}"
+alloy_holdout,1,CNN + attention,"{'ridge': 1000, 'epochs': [34, 1, 25]}"
+alloy_holdout,1,CNN + phase attention,"{'ridge': 1000, 'epochs': [14, 1, 60]}"
+alloy_holdout,2,Mean,{}
+alloy_holdout,2,Ridge,{'alpha': 1000}
+alloy_holdout,2,LASSO,{'alpha': 0.12}
+alloy_holdout,2,PLS,{'n_components': 8}
+alloy_holdout,2,RBF-SVR,"{'C': 32.0, 'gamma': 0.00025}"
+alloy_holdout,2,Random forest,"{'max_features': 0.7, 'min_samples_leaf': 3}"
+alloy_holdout,2,MLP residual,"{'ridge': 1000, 'epochs': [8, 12, 49]}"
+alloy_holdout,2,CNN + mean,"{'ridge': 1000, 'epochs': [67, 17, 31]}"
+alloy_holdout,2,CNN + attention,"{'ridge': 1000, 'epochs': [34, 16, 28]}"
+alloy_holdout,2,CNN + phase attention,"{'ridge': 1000, 'epochs': [66, 14, 36]}"
+alloy_holdout,3,Mean,{}
+alloy_holdout,3,Ridge,{'alpha': 1000}
+alloy_holdout,3,LASSO,{'alpha': 0.048}
+alloy_holdout,3,PLS,{'n_components': 2}
+alloy_holdout,3,RBF-SVR,"{'C': 32.0, 'gamma': 0.00025}"
+alloy_holdout,3,Random forest,"{'max_features': 0.25, 'min_samples_leaf': 3}"
+alloy_holdout,3,MLP residual,"{'ridge': 1000, 'epochs': [8, 27, 35]}"
+alloy_holdout,3,CNN + mean,"{'ridge': 1000, 'epochs': [1, 70, 70]}"
+alloy_holdout,3,CNN + attention,"{'ridge': 1000, 'epochs': [1, 37, 63]}"
+alloy_holdout,3,CNN + phase attention,"{'ridge': 1000, 'epochs': [68, 35, 70]}"
+alloy_holdout,4,Mean,{}
+alloy_holdout,4,Ridge,{'alpha': 10}
+alloy_holdout,4,LASSO,{'alpha': 0.012}
+alloy_holdout,4,PLS,{'n_components': 8}
+alloy_holdout,4,RBF-SVR,"{'C': 32.0, 'gamma': 0.00025}"
+alloy_holdout,4,Random forest,"{'max_features': 0.25, 'min_samples_leaf': 3}"
+alloy_holdout,4,MLP residual,"{'ridge': 10, 'epochs': [45, 70, 1]}"
+alloy_holdout,4,CNN + mean,"{'ridge': 10, 'epochs': [70, 2, 10]}"
+alloy_holdout,4,CNN + attention,"{'ridge': 10, 'epochs': [66, 2, 10]}"
+alloy_holdout,4,CNN + phase attention,"{'ridge': 10, 'epochs': [70, 2, 8]}"
